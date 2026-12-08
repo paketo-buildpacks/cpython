@@ -40,6 +40,11 @@ api = "0.7"
     id = "python"
     patches = 2
 
+  [[metadata.dependency-constraints]]
+    constraint = "3.15.*"
+    id = "python"
+    patches = 2
+
 [[stacks]]
   id = "*"
 
