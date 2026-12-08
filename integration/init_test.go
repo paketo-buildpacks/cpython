@@ -4,7 +4,7 @@ import (
 	"encoding/json"
 	"os"
 	"path/filepath"
-	"strings"
+	"slices"
 	"testing"
 	"time"
 
@@ -106,7 +106,9 @@ func TestIntegration(t *testing.T) {
 
 	suite := spec.New("Integration", spec.Report(report.Terminal{}), spec.Parallel())
 	suite("Default", testDefault)
-	if strings.Contains(builder.LocalInfo.Stack.ID, "jammy") || strings.Contains(builder.LocalInfo.Stack.ID, "noble") {
+
+	knownStacks := []string{"jammy", "noble", "resolute"}
+	if slices.Contains(knownStacks, builder.LocalInfo.Stack.ID) {
 		suite("Offline", testOffline)
 	}
 	suite("LayerReuse", testLayerReuse)
@@ -116,7 +118,7 @@ func TestIntegration(t *testing.T) {
 func dependenciesForStack() []Dependency {
 	var stackMatcher = "*"
 	switch builder.LocalInfo.Stack.ID {
-	case "io.buildpacks.stacks.noble", "io.buildpacks.stacks.jammy":
+	case "io.buildpacks.stacks.resolute", "io.buildpacks.stacks.noble", "io.buildpacks.stacks.jammy":
 		stackMatcher = builder.LocalInfo.Stack.ID
 	default:
 	}
