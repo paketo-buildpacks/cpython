@@ -19,7 +19,7 @@ api = "0.7"
     arch = "amd64"
     checksum = "sha256:f276987f06270ae6c1fb4da620bd105edf78c31368c2f7e85e6c1d51c560b04b"
     cpe = "cpe:2.3:a:python:python:3.10.21:*:*:*:*:*:*:*"
-    deprecation_date = "2026-10-31T00:00:00Z"
+    deprecation_date = "2026-10-01T00:00:00Z"
     id = "python"
     licenses = ["0BSD", "CNRI-Python-GPL-Compatible"]
     name = "Python"
@@ -35,7 +35,7 @@ api = "0.7"
     arch = "arm64"
     checksum = "sha256:f276987f06270ae6c1fb4da620bd105edf78c31368c2f7e85e6c1d51c560b04b"
     cpe = "cpe:2.3:a:python:python:3.10.21:*:*:*:*:*:*:*"
-    deprecation_date = "2026-10-31T00:00:00Z"
+    deprecation_date = "2026-10-01T00:00:00Z"
     id = "python"
     licenses = ["0BSD", "CNRI-Python-GPL-Compatible"]
     name = "Python"
@@ -49,9 +49,9 @@ api = "0.7"
 
   [[metadata.dependencies]]
     arch = "amd64"
-    checksum = "sha256:092fa305191e960cbdba2217a59c96fab5a4e5a6fc2de443f8b140a84961f3a8"
+    checksum = "sha256:c272f0427dd494967fdce43d8ceb970a79819b0ccca6f70573d16034f4ed0e79"
     cpe = "cpe:2.3:a:python:python:3.10.21:*:*:*:*:*:*:*"
-    deprecation_date = "2026-10-31T00:00:00Z"
+    deprecation_date = "2026-10-01T00:00:00Z"
     id = "python"
     licenses = ["0BSD", "CNRI-Python-GPL-Compatible"]
     name = "Python"
@@ -60,14 +60,14 @@ api = "0.7"
     source = "https://www.python.org/ftp/python/3.10.21/Python-3.10.21.tgz"
     source-checksum = "sha256:f276987f06270ae6c1fb4da620bd105edf78c31368c2f7e85e6c1d51c560b04b"
     stacks = ["io.buildpacks.stacks.jammy"]
-    uri = "https://artifacts.paketo.io/python/python_3.10.21_linux_amd64_jammy_092fa305.tgz"
+    uri = "https://artifacts.paketo.io/python/python_3.10.21_linux_amd64_jammy_c272f042.tgz"
     version = "3.10.21"
 
   [[metadata.dependencies]]
     arch = "arm64"
-    checksum = "sha256:a5418ecac9a631bbfb08c180ef15242f76d8fb9320e731ca74d64c870b251df0"
+    checksum = "sha256:ac6a95cfb57be83a060a8c055115c0ca65d59fe0b979c8ffe7feb18e5d5d08c8"
     cpe = "cpe:2.3:a:python:python:3.10.21:*:*:*:*:*:*:*"
-    deprecation_date = "2026-10-31T00:00:00Z"
+    deprecation_date = "2026-10-01T00:00:00Z"
     id = "python"
     licenses = ["0BSD", "CNRI-Python-GPL-Compatible"]
     name = "Python"
@@ -76,14 +76,14 @@ api = "0.7"
     source = "https://www.python.org/ftp/python/3.10.21/Python-3.10.21.tgz"
     source-checksum = "sha256:f276987f06270ae6c1fb4da620bd105edf78c31368c2f7e85e6c1d51c560b04b"
     stacks = ["io.buildpacks.stacks.jammy"]
-    uri = "https://artifacts.paketo.io/python/python_3.10.21_linux_arm64_jammy_a5418eca.tgz"
+    uri = "https://artifacts.paketo.io/python/python_3.10.21_linux_arm64_jammy_ac6a95cf.tgz"
     version = "3.10.21"
 
   [[metadata.dependencies]]
     arch = "amd64"
-    checksum = "sha256:4d7f35f28dab82ad396d8b204c490be2783c600e7e04591f381fc5abba4f090e"
+    checksum = "sha256:8a183a7372ca3925b6cc3c3a5b304cc3b36d1d5209bd6c23be28c297f9c19817"
     cpe = "cpe:2.3:a:python:python:3.10.21:*:*:*:*:*:*:*"
-    deprecation_date = "2026-10-31T00:00:00Z"
+    deprecation_date = "2026-10-01T00:00:00Z"
     id = "python"
     licenses = ["0BSD", "CNRI-Python-GPL-Compatible"]
     name = "Python"
@@ -92,14 +92,14 @@ api = "0.7"
     source = "https://www.python.org/ftp/python/3.10.21/Python-3.10.21.tgz"
     source-checksum = "sha256:f276987f06270ae6c1fb4da620bd105edf78c31368c2f7e85e6c1d51c560b04b"
     stacks = ["io.buildpacks.stacks.noble"]
-    uri = "https://artifacts.paketo.io/python/python_3.10.21_linux_amd64_noble_4d7f35f2.tgz"
+    uri = "https://artifacts.paketo.io/python/python_3.10.21_linux_amd64_noble_8a183a73.tgz"
     version = "3.10.21"
 
   [[metadata.dependencies]]
     arch = "arm64"
-    checksum = "sha256:9a0355a027aacc4d60b9bf9bf0d7e623213c4fde0a127255e8f6be6318228fc7"
+    checksum = "sha256:986df7c71ba12ef2f563e5da9d1a61be13a795b48f5e1ea2ed81408d93640276"
     cpe = "cpe:2.3:a:python:python:3.10.21:*:*:*:*:*:*:*"
-    deprecation_date = "2026-10-31T00:00:00Z"
+    deprecation_date = "2026-10-01T00:00:00Z"
     id = "python"
     licenses = ["0BSD", "CNRI-Python-GPL-Compatible"]
     name = "Python"
@@ -108,14 +108,46 @@ api = "0.7"
     source = "https://www.python.org/ftp/python/3.10.21/Python-3.10.21.tgz"
     source-checksum = "sha256:f276987f06270ae6c1fb4da620bd105edf78c31368c2f7e85e6c1d51c560b04b"
     stacks = ["io.buildpacks.stacks.noble"]
-    uri = "https://artifacts.paketo.io/python/python_3.10.21_linux_arm64_noble_9a0355a0.tgz"
+    uri = "https://artifacts.paketo.io/python/python_3.10.21_linux_arm64_noble_986df7c7.tgz"
+    version = "3.10.21"
+
+  [[metadata.dependencies]]
+    arch = "amd64"
+    checksum = "sha256:fc4c7436495e1e2e5a0990dae1ee44dbed00ee5fa948d6c3197bd4b32520ef77"
+    cpe = "cpe:2.3:a:python:python:3.10.21:*:*:*:*:*:*:*"
+    deprecation_date = "2026-10-01T00:00:00Z"
+    id = "python"
+    licenses = ["0BSD", "CNRI-Python-GPL-Compatible"]
+    name = "Python"
+    os = "linux"
+    purl = "pkg:generic/python@3.10.21?checksum=f276987f06270ae6c1fb4da620bd105edf78c31368c2f7e85e6c1d51c560b04b&download_url=https://www.python.org/ftp/python/3.10.21/Python-3.10.21.tgz"
+    source = "https://www.python.org/ftp/python/3.10.21/Python-3.10.21.tgz"
+    source-checksum = "sha256:f276987f06270ae6c1fb4da620bd105edf78c31368c2f7e85e6c1d51c560b04b"
+    stacks = ["io.buildpacks.stacks.resolute"]
+    uri = "https://artifacts.paketo.io/python/python_3.10.21_linux_amd64_resolute_fc4c7436.tgz"
+    version = "3.10.21"
+
+  [[metadata.dependencies]]
+    arch = "arm64"
+    checksum = "sha256:c60a87bb506c4f8e3c0f308dcb581c1e1a9e06115ec6e5a9bbf9de8823ce680e"
+    cpe = "cpe:2.3:a:python:python:3.10.21:*:*:*:*:*:*:*"
+    deprecation_date = "2026-10-01T00:00:00Z"
+    id = "python"
+    licenses = ["0BSD", "CNRI-Python-GPL-Compatible"]
+    name = "Python"
+    os = "linux"
+    purl = "pkg:generic/python@3.10.21?checksum=f276987f06270ae6c1fb4da620bd105edf78c31368c2f7e85e6c1d51c560b04b&download_url=https://www.python.org/ftp/python/3.10.21/Python-3.10.21.tgz"
+    source = "https://www.python.org/ftp/python/3.10.21/Python-3.10.21.tgz"
+    source-checksum = "sha256:f276987f06270ae6c1fb4da620bd105edf78c31368c2f7e85e6c1d51c560b04b"
+    stacks = ["io.buildpacks.stacks.resolute"]
+    uri = "https://artifacts.paketo.io/python/python_3.10.21_linux_arm64_resolute_c60a87bb.tgz"
     version = "3.10.21"
 
   [[metadata.dependencies]]
     arch = "amd64"
     checksum = "sha256:9448b34d16f8e3db0964ac3ed9fb283197747543c2c021f283ffd2c8b7287357"
     cpe = "cpe:2.3:a:python:python:3.10.22:*:*:*:*:*:*:*"
-    deprecation_date = "2026-10-31T00:00:00Z"
+    deprecation_date = "2026-10-01T00:00:00Z"
     id = "python"
     licenses = ["0BSD", "CNRI-Python-GPL-Compatible"]
     name = "Python"
@@ -131,7 +163,7 @@ api = "0.7"
     arch = "arm64"
     checksum = "sha256:9448b34d16f8e3db0964ac3ed9fb283197747543c2c021f283ffd2c8b7287357"
     cpe = "cpe:2.3:a:python:python:3.10.22:*:*:*:*:*:*:*"
-    deprecation_date = "2026-10-31T00:00:00Z"
+    deprecation_date = "2026-10-01T00:00:00Z"
     id = "python"
     licenses = ["0BSD", "CNRI-Python-GPL-Compatible"]
     name = "Python"
@@ -145,9 +177,9 @@ api = "0.7"
 
   [[metadata.dependencies]]
     arch = "amd64"
-    checksum = "sha256:2ecf83d7303f576e59e04b339ddbb07e25cd2cf2f37f531fcba5a0189662cb78"
+    checksum = "sha256:e5c005f6825345ea4abb77ef1c89e12956a244ea4eb5e58855e5dffb5730ba52"
     cpe = "cpe:2.3:a:python:python:3.10.22:*:*:*:*:*:*:*"
-    deprecation_date = "2026-10-31T00:00:00Z"
+    deprecation_date = "2026-10-01T00:00:00Z"
     id = "python"
     licenses = ["0BSD", "CNRI-Python-GPL-Compatible"]
     name = "Python"
@@ -156,14 +188,14 @@ api = "0.7"
     source = "https://www.python.org/ftp/python/3.10.22/Python-3.10.22.tgz"
     source-checksum = "sha256:9448b34d16f8e3db0964ac3ed9fb283197747543c2c021f283ffd2c8b7287357"
     stacks = ["io.buildpacks.stacks.jammy"]
-    uri = "https://artifacts.paketo.io/python/python_3.10.22_linux_amd64_jammy_2ecf83d7.tgz"
+    uri = "https://artifacts.paketo.io/python/python_3.10.22_linux_amd64_jammy_e5c005f6.tgz"
     version = "3.10.22"
 
   [[metadata.dependencies]]
     arch = "arm64"
-    checksum = "sha256:6b2ed2f9a54969cefcd5f57c5cbcee0a49bc07acae4c2fbc0c8dcf0f034fc463"
+    checksum = "sha256:eb5a454a0371e5eb7528a9f21951f97515e4cd0ea23092138dbb4cde35861548"
     cpe = "cpe:2.3:a:python:python:3.10.22:*:*:*:*:*:*:*"
-    deprecation_date = "2026-10-31T00:00:00Z"
+    deprecation_date = "2026-10-01T00:00:00Z"
     id = "python"
     licenses = ["0BSD", "CNRI-Python-GPL-Compatible"]
     name = "Python"
@@ -172,14 +204,14 @@ api = "0.7"
     source = "https://www.python.org/ftp/python/3.10.22/Python-3.10.22.tgz"
     source-checksum = "sha256:9448b34d16f8e3db0964ac3ed9fb283197747543c2c021f283ffd2c8b7287357"
     stacks = ["io.buildpacks.stacks.jammy"]
-    uri = "https://artifacts.paketo.io/python/python_3.10.22_linux_arm64_jammy_6b2ed2f9.tgz"
+    uri = "https://artifacts.paketo.io/python/python_3.10.22_linux_arm64_jammy_eb5a454a.tgz"
     version = "3.10.22"
 
   [[metadata.dependencies]]
     arch = "amd64"
-    checksum = "sha256:4d0b907c5eead8851cbc2d1f7a617b48c727992cfe7c25c47fbe9ddb09ec87a5"
+    checksum = "sha256:fa7864e645f828117acb00b46213c0a997b4cc601af0940b3a2b7aaa8f0ec490"
     cpe = "cpe:2.3:a:python:python:3.10.22:*:*:*:*:*:*:*"
-    deprecation_date = "2026-10-31T00:00:00Z"
+    deprecation_date = "2026-10-01T00:00:00Z"
     id = "python"
     licenses = ["0BSD", "CNRI-Python-GPL-Compatible"]
     name = "Python"
@@ -188,14 +220,14 @@ api = "0.7"
     source = "https://www.python.org/ftp/python/3.10.22/Python-3.10.22.tgz"
     source-checksum = "sha256:9448b34d16f8e3db0964ac3ed9fb283197747543c2c021f283ffd2c8b7287357"
     stacks = ["io.buildpacks.stacks.noble"]
-    uri = "https://artifacts.paketo.io/python/python_3.10.22_linux_amd64_noble_4d0b907c.tgz"
+    uri = "https://artifacts.paketo.io/python/python_3.10.22_linux_amd64_noble_fa7864e6.tgz"
     version = "3.10.22"
 
   [[metadata.dependencies]]
     arch = "arm64"
-    checksum = "sha256:3de44c5bb33c91cd7a351cba5ea6b900e2540354a241d279f3f5924c48a304e0"
+    checksum = "sha256:4f915f275d18b3b9589fb6e20d032807cee1851175d948075dacf8b2e6f8132e"
     cpe = "cpe:2.3:a:python:python:3.10.22:*:*:*:*:*:*:*"
-    deprecation_date = "2026-10-31T00:00:00Z"
+    deprecation_date = "2026-10-01T00:00:00Z"
     id = "python"
     licenses = ["0BSD", "CNRI-Python-GPL-Compatible"]
     name = "Python"
@@ -204,7 +236,39 @@ api = "0.7"
     source = "https://www.python.org/ftp/python/3.10.22/Python-3.10.22.tgz"
     source-checksum = "sha256:9448b34d16f8e3db0964ac3ed9fb283197747543c2c021f283ffd2c8b7287357"
     stacks = ["io.buildpacks.stacks.noble"]
-    uri = "https://artifacts.paketo.io/python/python_3.10.22_linux_arm64_noble_3de44c5b.tgz"
+    uri = "https://artifacts.paketo.io/python/python_3.10.22_linux_arm64_noble_4f915f27.tgz"
+    version = "3.10.22"
+
+  [[metadata.dependencies]]
+    arch = "amd64"
+    checksum = "sha256:7dad445f0d4d1e9e690ebdb9f1054f862ffad3ae357ba110e85f4a02a1fb29cc"
+    cpe = "cpe:2.3:a:python:python:3.10.22:*:*:*:*:*:*:*"
+    deprecation_date = "2026-10-01T00:00:00Z"
+    id = "python"
+    licenses = ["0BSD", "CNRI-Python-GPL-Compatible"]
+    name = "Python"
+    os = "linux"
+    purl = "pkg:generic/python@3.10.22?checksum=9448b34d16f8e3db0964ac3ed9fb283197747543c2c021f283ffd2c8b7287357&download_url=https://www.python.org/ftp/python/3.10.22/Python-3.10.22.tgz"
+    source = "https://www.python.org/ftp/python/3.10.22/Python-3.10.22.tgz"
+    source-checksum = "sha256:9448b34d16f8e3db0964ac3ed9fb283197747543c2c021f283ffd2c8b7287357"
+    stacks = ["io.buildpacks.stacks.resolute"]
+    uri = "https://artifacts.paketo.io/python/python_3.10.22_linux_amd64_resolute_7dad445f.tgz"
+    version = "3.10.22"
+
+  [[metadata.dependencies]]
+    arch = "arm64"
+    checksum = "sha256:96bb367ba1a75e4cca9e6956127309615e17f9de0c31e3481caba30910daf78b"
+    cpe = "cpe:2.3:a:python:python:3.10.22:*:*:*:*:*:*:*"
+    deprecation_date = "2026-10-01T00:00:00Z"
+    id = "python"
+    licenses = ["0BSD", "CNRI-Python-GPL-Compatible"]
+    name = "Python"
+    os = "linux"
+    purl = "pkg:generic/python@3.10.22?checksum=9448b34d16f8e3db0964ac3ed9fb283197747543c2c021f283ffd2c8b7287357&download_url=https://www.python.org/ftp/python/3.10.22/Python-3.10.22.tgz"
+    source = "https://www.python.org/ftp/python/3.10.22/Python-3.10.22.tgz"
+    source-checksum = "sha256:9448b34d16f8e3db0964ac3ed9fb283197747543c2c021f283ffd2c8b7287357"
+    stacks = ["io.buildpacks.stacks.resolute"]
+    uri = "https://artifacts.paketo.io/python/python_3.10.22_linux_arm64_resolute_96bb367b.tgz"
     version = "3.10.22"
 
   [[metadata.dependencies]]
@@ -241,7 +305,7 @@ api = "0.7"
 
   [[metadata.dependencies]]
     arch = "amd64"
-    checksum = "sha256:5100127c4f5e9ae59cecc1b2c46c0faeb2d3fd3161b9d4211cb24c33e1bd990d"
+    checksum = "sha256:a137e11f732dc37614c9e804c12af4c1b63a3d6ae454b1352f02ba7552a7006a"
     cpe = "cpe:2.3:a:python:python:3.11.17:*:*:*:*:*:*:*"
     deprecation_date = "2027-10-31T00:00:00Z"
     id = "python"
@@ -252,12 +316,12 @@ api = "0.7"
     source = "https://www.python.org/ftp/python/3.11.17/Python-3.11.17.tgz"
     source-checksum = "sha256:53cdee63ac4bf12387b7b33a53d3b1f8f4941cad73807a7b4fe91bb001ef004a"
     stacks = ["io.buildpacks.stacks.jammy"]
-    uri = "https://artifacts.paketo.io/python/python_3.11.17_linux_amd64_jammy_5100127c.tgz"
+    uri = "https://artifacts.paketo.io/python/python_3.11.17_linux_amd64_jammy_a137e11f.tgz"
     version = "3.11.17"
 
   [[metadata.dependencies]]
     arch = "arm64"
-    checksum = "sha256:ce96abf19217e5d955287f3039c0febeb4e7af135b3ef1818bd7505c1baf89ec"
+    checksum = "sha256:37645398873ae6823c975b9dec031846a74863f2a519771de2ec64c47a8f3478"
     cpe = "cpe:2.3:a:python:python:3.11.17:*:*:*:*:*:*:*"
     deprecation_date = "2027-10-31T00:00:00Z"
     id = "python"
@@ -268,12 +332,12 @@ api = "0.7"
     source = "https://www.python.org/ftp/python/3.11.17/Python-3.11.17.tgz"
     source-checksum = "sha256:53cdee63ac4bf12387b7b33a53d3b1f8f4941cad73807a7b4fe91bb001ef004a"
     stacks = ["io.buildpacks.stacks.jammy"]
-    uri = "https://artifacts.paketo.io/python/python_3.11.17_linux_arm64_jammy_ce96abf1.tgz"
+    uri = "https://artifacts.paketo.io/python/python_3.11.17_linux_arm64_jammy_37645398.tgz"
     version = "3.11.17"
 
   [[metadata.dependencies]]
     arch = "amd64"
-    checksum = "sha256:120f480134a69b5c0c0635c2f61ddd8c35a0f2fef7bb5f7091aed0ce61a7442c"
+    checksum = "sha256:ad255740808bc0e57c273edb3a65a35e1293d531c47e3f2878e9be4b32ff61d7"
     cpe = "cpe:2.3:a:python:python:3.11.17:*:*:*:*:*:*:*"
     deprecation_date = "2027-10-31T00:00:00Z"
     id = "python"
@@ -284,12 +348,12 @@ api = "0.7"
     source = "https://www.python.org/ftp/python/3.11.17/Python-3.11.17.tgz"
     source-checksum = "sha256:53cdee63ac4bf12387b7b33a53d3b1f8f4941cad73807a7b4fe91bb001ef004a"
     stacks = ["io.buildpacks.stacks.noble"]
-    uri = "https://artifacts.paketo.io/python/python_3.11.17_linux_amd64_noble_120f4801.tgz"
+    uri = "https://artifacts.paketo.io/python/python_3.11.17_linux_amd64_noble_ad255740.tgz"
     version = "3.11.17"
 
   [[metadata.dependencies]]
     arch = "arm64"
-    checksum = "sha256:54964f8da7f30d428cc6e2a05d9d99fb2b3539a3766560f2bae5da9980972955"
+    checksum = "sha256:6d8ae2409c0bb1c8bebd3803868136bf86dbb94d86e527078ae699a704c355a2"
     cpe = "cpe:2.3:a:python:python:3.11.17:*:*:*:*:*:*:*"
     deprecation_date = "2027-10-31T00:00:00Z"
     id = "python"
@@ -300,7 +364,39 @@ api = "0.7"
     source = "https://www.python.org/ftp/python/3.11.17/Python-3.11.17.tgz"
     source-checksum = "sha256:53cdee63ac4bf12387b7b33a53d3b1f8f4941cad73807a7b4fe91bb001ef004a"
     stacks = ["io.buildpacks.stacks.noble"]
-    uri = "https://artifacts.paketo.io/python/python_3.11.17_linux_arm64_noble_54964f8d.tgz"
+    uri = "https://artifacts.paketo.io/python/python_3.11.17_linux_arm64_noble_6d8ae240.tgz"
+    version = "3.11.17"
+
+  [[metadata.dependencies]]
+    arch = "amd64"
+    checksum = "sha256:c567970d59d018d2506c31e5948315558f36d5359816bac1ec860346ecca0b1a"
+    cpe = "cpe:2.3:a:python:python:3.11.17:*:*:*:*:*:*:*"
+    deprecation_date = "2027-10-31T00:00:00Z"
+    id = "python"
+    licenses = ["0BSD", "CNRI-Python-GPL-Compatible"]
+    name = "Python"
+    os = "linux"
+    purl = "pkg:generic/python@3.11.17?checksum=53cdee63ac4bf12387b7b33a53d3b1f8f4941cad73807a7b4fe91bb001ef004a&download_url=https://www.python.org/ftp/python/3.11.17/Python-3.11.17.tgz"
+    source = "https://www.python.org/ftp/python/3.11.17/Python-3.11.17.tgz"
+    source-checksum = "sha256:53cdee63ac4bf12387b7b33a53d3b1f8f4941cad73807a7b4fe91bb001ef004a"
+    stacks = ["io.buildpacks.stacks.resolute"]
+    uri = "https://artifacts.paketo.io/python/python_3.11.17_linux_amd64_resolute_c567970d.tgz"
+    version = "3.11.17"
+
+  [[metadata.dependencies]]
+    arch = "arm64"
+    checksum = "sha256:0942cea40b8967f6d24dd4b18fbc075453078eecce1a4b127d25ea3723fb929d"
+    cpe = "cpe:2.3:a:python:python:3.11.17:*:*:*:*:*:*:*"
+    deprecation_date = "2027-10-31T00:00:00Z"
+    id = "python"
+    licenses = ["0BSD", "CNRI-Python-GPL-Compatible"]
+    name = "Python"
+    os = "linux"
+    purl = "pkg:generic/python@3.11.17?checksum=53cdee63ac4bf12387b7b33a53d3b1f8f4941cad73807a7b4fe91bb001ef004a&download_url=https://www.python.org/ftp/python/3.11.17/Python-3.11.17.tgz"
+    source = "https://www.python.org/ftp/python/3.11.17/Python-3.11.17.tgz"
+    source-checksum = "sha256:53cdee63ac4bf12387b7b33a53d3b1f8f4941cad73807a7b4fe91bb001ef004a"
+    stacks = ["io.buildpacks.stacks.resolute"]
+    uri = "https://artifacts.paketo.io/python/python_3.11.17_linux_arm64_resolute_0942cea4.tgz"
     version = "3.11.17"
 
   [[metadata.dependencies]]
@@ -337,7 +433,7 @@ api = "0.7"
 
   [[metadata.dependencies]]
     arch = "amd64"
-    checksum = "sha256:ba355f69959236be78b3a11a4f13479c01449423645d575a78bb40cad3c04328"
+    checksum = "sha256:9b0241cd644e4458a43c8f93ea5ad651f4874a50b16f1a207dd1d693731f85eb"
     cpe = "cpe:2.3:a:python:python:3.11.18:*:*:*:*:*:*:*"
     deprecation_date = "2027-10-31T00:00:00Z"
     id = "python"
@@ -348,12 +444,12 @@ api = "0.7"
     source = "https://www.python.org/ftp/python/3.11.18/Python-3.11.18.tgz"
     source-checksum = "sha256:5f62711b12470fd435f83f1451c1b1ef4a179aebc715c716874b0967567d814e"
     stacks = ["io.buildpacks.stacks.jammy"]
-    uri = "https://artifacts.paketo.io/python/python_3.11.18_linux_amd64_jammy_ba355f69.tgz"
+    uri = "https://artifacts.paketo.io/python/python_3.11.18_linux_amd64_jammy_9b0241cd.tgz"
     version = "3.11.18"
 
   [[metadata.dependencies]]
     arch = "arm64"
-    checksum = "sha256:58cf12f72886ac940ed0a7604f3ceb9f88f54ade4c74e43c1a14b696b213bccb"
+    checksum = "sha256:6d2fffda9ac6f4bbbe2e0a86946455b3d42d2e2ebdc9ebc418e66a139787c2eb"
     cpe = "cpe:2.3:a:python:python:3.11.18:*:*:*:*:*:*:*"
     deprecation_date = "2027-10-31T00:00:00Z"
     id = "python"
@@ -364,12 +460,12 @@ api = "0.7"
     source = "https://www.python.org/ftp/python/3.11.18/Python-3.11.18.tgz"
     source-checksum = "sha256:5f62711b12470fd435f83f1451c1b1ef4a179aebc715c716874b0967567d814e"
     stacks = ["io.buildpacks.stacks.jammy"]
-    uri = "https://artifacts.paketo.io/python/python_3.11.18_linux_arm64_jammy_58cf12f7.tgz"
+    uri = "https://artifacts.paketo.io/python/python_3.11.18_linux_arm64_jammy_6d2fffda.tgz"
     version = "3.11.18"
 
   [[metadata.dependencies]]
     arch = "amd64"
-    checksum = "sha256:eacaf762d82412a161f622882d106f8b9f0f02d2b5620c48a5d3db08be5b8e53"
+    checksum = "sha256:05a48fdd2efd5e3f0aa934c593a49e83209d2563836bd610429b18ee0b4b3776"
     cpe = "cpe:2.3:a:python:python:3.11.18:*:*:*:*:*:*:*"
     deprecation_date = "2027-10-31T00:00:00Z"
     id = "python"
@@ -380,12 +476,12 @@ api = "0.7"
     source = "https://www.python.org/ftp/python/3.11.18/Python-3.11.18.tgz"
     source-checksum = "sha256:5f62711b12470fd435f83f1451c1b1ef4a179aebc715c716874b0967567d814e"
     stacks = ["io.buildpacks.stacks.noble"]
-    uri = "https://artifacts.paketo.io/python/python_3.11.18_linux_amd64_noble_eacaf762.tgz"
+    uri = "https://artifacts.paketo.io/python/python_3.11.18_linux_amd64_noble_05a48fdd.tgz"
     version = "3.11.18"
 
   [[metadata.dependencies]]
     arch = "arm64"
-    checksum = "sha256:c4c47bc202dd62f0a665b85e6de43b6f3a4815c2d6d966037741312aa406f51a"
+    checksum = "sha256:f9ab1ded71da08ee288e7a9389bf23e52801615cbb383ea8de69280884d9c55e"
     cpe = "cpe:2.3:a:python:python:3.11.18:*:*:*:*:*:*:*"
     deprecation_date = "2027-10-31T00:00:00Z"
     id = "python"
@@ -396,7 +492,39 @@ api = "0.7"
     source = "https://www.python.org/ftp/python/3.11.18/Python-3.11.18.tgz"
     source-checksum = "sha256:5f62711b12470fd435f83f1451c1b1ef4a179aebc715c716874b0967567d814e"
     stacks = ["io.buildpacks.stacks.noble"]
-    uri = "https://artifacts.paketo.io/python/python_3.11.18_linux_arm64_noble_c4c47bc2.tgz"
+    uri = "https://artifacts.paketo.io/python/python_3.11.18_linux_arm64_noble_f9ab1ded.tgz"
+    version = "3.11.18"
+
+  [[metadata.dependencies]]
+    arch = "amd64"
+    checksum = "sha256:5735f38e5f003f30cf25554d452ea4751ef75b2e805aa5a80f1c4b2d9a16f152"
+    cpe = "cpe:2.3:a:python:python:3.11.18:*:*:*:*:*:*:*"
+    deprecation_date = "2027-10-31T00:00:00Z"
+    id = "python"
+    licenses = ["0BSD", "CNRI-Python-GPL-Compatible"]
+    name = "Python"
+    os = "linux"
+    purl = "pkg:generic/python@3.11.18?checksum=5f62711b12470fd435f83f1451c1b1ef4a179aebc715c716874b0967567d814e&download_url=https://www.python.org/ftp/python/3.11.18/Python-3.11.18.tgz"
+    source = "https://www.python.org/ftp/python/3.11.18/Python-3.11.18.tgz"
+    source-checksum = "sha256:5f62711b12470fd435f83f1451c1b1ef4a179aebc715c716874b0967567d814e"
+    stacks = ["io.buildpacks.stacks.resolute"]
+    uri = "https://artifacts.paketo.io/python/python_3.11.18_linux_amd64_resolute_5735f38e.tgz"
+    version = "3.11.18"
+
+  [[metadata.dependencies]]
+    arch = "arm64"
+    checksum = "sha256:de104e83e974c4c086ba02f3b3f3f28e8425639d1d9c7e9360847e00077a3365"
+    cpe = "cpe:2.3:a:python:python:3.11.18:*:*:*:*:*:*:*"
+    deprecation_date = "2027-10-31T00:00:00Z"
+    id = "python"
+    licenses = ["0BSD", "CNRI-Python-GPL-Compatible"]
+    name = "Python"
+    os = "linux"
+    purl = "pkg:generic/python@3.11.18?checksum=5f62711b12470fd435f83f1451c1b1ef4a179aebc715c716874b0967567d814e&download_url=https://www.python.org/ftp/python/3.11.18/Python-3.11.18.tgz"
+    source = "https://www.python.org/ftp/python/3.11.18/Python-3.11.18.tgz"
+    source-checksum = "sha256:5f62711b12470fd435f83f1451c1b1ef4a179aebc715c716874b0967567d814e"
+    stacks = ["io.buildpacks.stacks.resolute"]
+    uri = "https://artifacts.paketo.io/python/python_3.11.18_linux_arm64_resolute_de104e83.tgz"
     version = "3.11.18"
 
   [[metadata.dependencies]]
@@ -433,7 +561,7 @@ api = "0.7"
 
   [[metadata.dependencies]]
     arch = "amd64"
-    checksum = "sha256:3ac74a7aa7948f7ecf3853dd484bf764818c9dc6459a9d2eb2df0ae51baf8f65"
+    checksum = "sha256:ac4dc25a4f2693ce2cdb999269e1a7e0a61587dd5de1e3c157b2d527eeea6d9e"
     cpe = "cpe:2.3:a:python:python:3.12.15:*:*:*:*:*:*:*"
     deprecation_date = "2028-10-31T00:00:00Z"
     id = "python"
@@ -444,12 +572,12 @@ api = "0.7"
     source = "https://www.python.org/ftp/python/3.12.15/Python-3.12.15.tgz"
     source-checksum = "sha256:de1a241a519e0a3374fea98988d0b52c886743f9d953f23be8269cc7b59c5fab"
     stacks = ["io.buildpacks.stacks.jammy"]
-    uri = "https://artifacts.paketo.io/python/python_3.12.15_linux_amd64_jammy_3ac74a7a.tgz"
+    uri = "https://artifacts.paketo.io/python/python_3.12.15_linux_amd64_jammy_ac4dc25a.tgz"
     version = "3.12.15"
 
   [[metadata.dependencies]]
     arch = "arm64"
-    checksum = "sha256:3e500edaaf1131c904852163b7584d4234428ae0ac7f1969ed06834114a30e39"
+    checksum = "sha256:80827dcfda607c784bac4d62d2fe78da8f3ccf64f20fecf5dc21b7bd54ce7cea"
     cpe = "cpe:2.3:a:python:python:3.12.15:*:*:*:*:*:*:*"
     deprecation_date = "2028-10-31T00:00:00Z"
     id = "python"
@@ -460,12 +588,12 @@ api = "0.7"
     source = "https://www.python.org/ftp/python/3.12.15/Python-3.12.15.tgz"
     source-checksum = "sha256:de1a241a519e0a3374fea98988d0b52c886743f9d953f23be8269cc7b59c5fab"
     stacks = ["io.buildpacks.stacks.jammy"]
-    uri = "https://artifacts.paketo.io/python/python_3.12.15_linux_arm64_jammy_3e500eda.tgz"
+    uri = "https://artifacts.paketo.io/python/python_3.12.15_linux_arm64_jammy_80827dcf.tgz"
     version = "3.12.15"
 
   [[metadata.dependencies]]
     arch = "amd64"
-    checksum = "sha256:5ffae5c36685ca68a55bd3f3935d14b0a3cdc5a5b82a83717e3aa8d811409ca9"
+    checksum = "sha256:3f87b0e30dc2e7a2f1b03c5b90948aa09ecf0aceca9b34e3c47c77acc84dd485"
     cpe = "cpe:2.3:a:python:python:3.12.15:*:*:*:*:*:*:*"
     deprecation_date = "2028-10-31T00:00:00Z"
     id = "python"
@@ -476,12 +604,12 @@ api = "0.7"
     source = "https://www.python.org/ftp/python/3.12.15/Python-3.12.15.tgz"
     source-checksum = "sha256:de1a241a519e0a3374fea98988d0b52c886743f9d953f23be8269cc7b59c5fab"
     stacks = ["io.buildpacks.stacks.noble"]
-    uri = "https://artifacts.paketo.io/python/python_3.12.15_linux_amd64_noble_5ffae5c3.tgz"
+    uri = "https://artifacts.paketo.io/python/python_3.12.15_linux_amd64_noble_3f87b0e3.tgz"
     version = "3.12.15"
 
   [[metadata.dependencies]]
     arch = "arm64"
-    checksum = "sha256:1607b2f34c13c430b6bc623a999ac6feab200df1a0cf721b3e8467e68c7b544b"
+    checksum = "sha256:a03b72733059e7ae57e8893379b4481f0531385375eb191f1b816ba7125d9568"
     cpe = "cpe:2.3:a:python:python:3.12.15:*:*:*:*:*:*:*"
     deprecation_date = "2028-10-31T00:00:00Z"
     id = "python"
@@ -492,7 +620,39 @@ api = "0.7"
     source = "https://www.python.org/ftp/python/3.12.15/Python-3.12.15.tgz"
     source-checksum = "sha256:de1a241a519e0a3374fea98988d0b52c886743f9d953f23be8269cc7b59c5fab"
     stacks = ["io.buildpacks.stacks.noble"]
-    uri = "https://artifacts.paketo.io/python/python_3.12.15_linux_arm64_noble_1607b2f3.tgz"
+    uri = "https://artifacts.paketo.io/python/python_3.12.15_linux_arm64_noble_a03b7273.tgz"
+    version = "3.12.15"
+
+  [[metadata.dependencies]]
+    arch = "amd64"
+    checksum = "sha256:5d51a85a457ac6ed109b6be8b471c1cca071b778edd8fce726e433e564283550"
+    cpe = "cpe:2.3:a:python:python:3.12.15:*:*:*:*:*:*:*"
+    deprecation_date = "2028-10-31T00:00:00Z"
+    id = "python"
+    licenses = ["0BSD", "CNRI-Python-GPL-Compatible"]
+    name = "Python"
+    os = "linux"
+    purl = "pkg:generic/python@3.12.15?checksum=de1a241a519e0a3374fea98988d0b52c886743f9d953f23be8269cc7b59c5fab&download_url=https://www.python.org/ftp/python/3.12.15/Python-3.12.15.tgz"
+    source = "https://www.python.org/ftp/python/3.12.15/Python-3.12.15.tgz"
+    source-checksum = "sha256:de1a241a519e0a3374fea98988d0b52c886743f9d953f23be8269cc7b59c5fab"
+    stacks = ["io.buildpacks.stacks.resolute"]
+    uri = "https://artifacts.paketo.io/python/python_3.12.15_linux_amd64_resolute_5d51a85a.tgz"
+    version = "3.12.15"
+
+  [[metadata.dependencies]]
+    arch = "arm64"
+    checksum = "sha256:163182864e7d825687da2aba99eaebb95d57c0890202f9a1737a9849a4f7d493"
+    cpe = "cpe:2.3:a:python:python:3.12.15:*:*:*:*:*:*:*"
+    deprecation_date = "2028-10-31T00:00:00Z"
+    id = "python"
+    licenses = ["0BSD", "CNRI-Python-GPL-Compatible"]
+    name = "Python"
+    os = "linux"
+    purl = "pkg:generic/python@3.12.15?checksum=de1a241a519e0a3374fea98988d0b52c886743f9d953f23be8269cc7b59c5fab&download_url=https://www.python.org/ftp/python/3.12.15/Python-3.12.15.tgz"
+    source = "https://www.python.org/ftp/python/3.12.15/Python-3.12.15.tgz"
+    source-checksum = "sha256:de1a241a519e0a3374fea98988d0b52c886743f9d953f23be8269cc7b59c5fab"
+    stacks = ["io.buildpacks.stacks.resolute"]
+    uri = "https://artifacts.paketo.io/python/python_3.12.15_linux_arm64_resolute_16318286.tgz"
     version = "3.12.15"
 
   [[metadata.dependencies]]
@@ -529,7 +689,7 @@ api = "0.7"
 
   [[metadata.dependencies]]
     arch = "amd64"
-    checksum = "sha256:4709aba1b4710137db8079806e70cd3dee9529553b1db1cfe9f39fed33dfa6d7"
+    checksum = "sha256:cd62dfa93b422fb5925c669f9a6a26aa37fdc2702977df09f674007592cd3f42"
     cpe = "cpe:2.3:a:python:python:3.12.16:*:*:*:*:*:*:*"
     deprecation_date = "2028-10-31T00:00:00Z"
     id = "python"
@@ -540,12 +700,12 @@ api = "0.7"
     source = "https://www.python.org/ftp/python/3.12.16/Python-3.12.16.tgz"
     source-checksum = "sha256:710c3e75dac8b2f258d9cd0f76e5c4c2e9175fac9e249c98901552f7cf33b7dd"
     stacks = ["io.buildpacks.stacks.jammy"]
-    uri = "https://artifacts.paketo.io/python/python_3.12.16_linux_amd64_jammy_4709aba1.tgz"
+    uri = "https://artifacts.paketo.io/python/python_3.12.16_linux_amd64_jammy_cd62dfa9.tgz"
     version = "3.12.16"
 
   [[metadata.dependencies]]
     arch = "arm64"
-    checksum = "sha256:5a80010bd633cbbd71a4071937750bb63e135e20acd5e71cfff9b9aa0b905ce6"
+    checksum = "sha256:829c723218694bc81b307b49454f0d7993184e18f8f74d955b2010860bee0fb1"
     cpe = "cpe:2.3:a:python:python:3.12.16:*:*:*:*:*:*:*"
     deprecation_date = "2028-10-31T00:00:00Z"
     id = "python"
@@ -556,12 +716,12 @@ api = "0.7"
     source = "https://www.python.org/ftp/python/3.12.16/Python-3.12.16.tgz"
     source-checksum = "sha256:710c3e75dac8b2f258d9cd0f76e5c4c2e9175fac9e249c98901552f7cf33b7dd"
     stacks = ["io.buildpacks.stacks.jammy"]
-    uri = "https://artifacts.paketo.io/python/python_3.12.16_linux_arm64_jammy_5a80010b.tgz"
+    uri = "https://artifacts.paketo.io/python/python_3.12.16_linux_arm64_jammy_829c7232.tgz"
     version = "3.12.16"
 
   [[metadata.dependencies]]
     arch = "amd64"
-    checksum = "sha256:cd129920f78f95bc7c19a22a5f8f18ce423e6fcb378a19798bd84fe9ef59b91e"
+    checksum = "sha256:5c629e73b0672ff43b67f3d0b583244fe38190eff3fbfa72cbc17371e5bf3157"
     cpe = "cpe:2.3:a:python:python:3.12.16:*:*:*:*:*:*:*"
     deprecation_date = "2028-10-31T00:00:00Z"
     id = "python"
@@ -572,12 +732,12 @@ api = "0.7"
     source = "https://www.python.org/ftp/python/3.12.16/Python-3.12.16.tgz"
     source-checksum = "sha256:710c3e75dac8b2f258d9cd0f76e5c4c2e9175fac9e249c98901552f7cf33b7dd"
     stacks = ["io.buildpacks.stacks.noble"]
-    uri = "https://artifacts.paketo.io/python/python_3.12.16_linux_amd64_noble_cd129920.tgz"
+    uri = "https://artifacts.paketo.io/python/python_3.12.16_linux_amd64_noble_5c629e73.tgz"
     version = "3.12.16"
 
   [[metadata.dependencies]]
     arch = "arm64"
-    checksum = "sha256:5eddcbf74e1238afb047f230e35ccb4509303334f21713d5332e074365c8924a"
+    checksum = "sha256:573e0da0cc0663551205c2cac46c2c34073ec41519d92192652828503932c5a2"
     cpe = "cpe:2.3:a:python:python:3.12.16:*:*:*:*:*:*:*"
     deprecation_date = "2028-10-31T00:00:00Z"
     id = "python"
@@ -588,7 +748,39 @@ api = "0.7"
     source = "https://www.python.org/ftp/python/3.12.16/Python-3.12.16.tgz"
     source-checksum = "sha256:710c3e75dac8b2f258d9cd0f76e5c4c2e9175fac9e249c98901552f7cf33b7dd"
     stacks = ["io.buildpacks.stacks.noble"]
-    uri = "https://artifacts.paketo.io/python/python_3.12.16_linux_arm64_noble_5eddcbf7.tgz"
+    uri = "https://artifacts.paketo.io/python/python_3.12.16_linux_arm64_noble_573e0da0.tgz"
+    version = "3.12.16"
+
+  [[metadata.dependencies]]
+    arch = "amd64"
+    checksum = "sha256:fdc35ad06f65aeee38f1ebb29e160fcb0de0c9fd6b61b4ad1404fe6834718c01"
+    cpe = "cpe:2.3:a:python:python:3.12.16:*:*:*:*:*:*:*"
+    deprecation_date = "2028-10-31T00:00:00Z"
+    id = "python"
+    licenses = ["0BSD", "CNRI-Python-GPL-Compatible"]
+    name = "Python"
+    os = "linux"
+    purl = "pkg:generic/python@3.12.16?checksum=710c3e75dac8b2f258d9cd0f76e5c4c2e9175fac9e249c98901552f7cf33b7dd&download_url=https://www.python.org/ftp/python/3.12.16/Python-3.12.16.tgz"
+    source = "https://www.python.org/ftp/python/3.12.16/Python-3.12.16.tgz"
+    source-checksum = "sha256:710c3e75dac8b2f258d9cd0f76e5c4c2e9175fac9e249c98901552f7cf33b7dd"
+    stacks = ["io.buildpacks.stacks.resolute"]
+    uri = "https://artifacts.paketo.io/python/python_3.12.16_linux_amd64_resolute_fdc35ad0.tgz"
+    version = "3.12.16"
+
+  [[metadata.dependencies]]
+    arch = "arm64"
+    checksum = "sha256:66106a7b381aaad509192e2cceb0e0abf550c6e023f6fd49853925ff14cd2ee5"
+    cpe = "cpe:2.3:a:python:python:3.12.16:*:*:*:*:*:*:*"
+    deprecation_date = "2028-10-31T00:00:00Z"
+    id = "python"
+    licenses = ["0BSD", "CNRI-Python-GPL-Compatible"]
+    name = "Python"
+    os = "linux"
+    purl = "pkg:generic/python@3.12.16?checksum=710c3e75dac8b2f258d9cd0f76e5c4c2e9175fac9e249c98901552f7cf33b7dd&download_url=https://www.python.org/ftp/python/3.12.16/Python-3.12.16.tgz"
+    source = "https://www.python.org/ftp/python/3.12.16/Python-3.12.16.tgz"
+    source-checksum = "sha256:710c3e75dac8b2f258d9cd0f76e5c4c2e9175fac9e249c98901552f7cf33b7dd"
+    stacks = ["io.buildpacks.stacks.resolute"]
+    uri = "https://artifacts.paketo.io/python/python_3.12.16_linux_arm64_resolute_66106a7b.tgz"
     version = "3.12.16"
 
   [[metadata.dependencies]]
@@ -625,7 +817,7 @@ api = "0.7"
 
   [[metadata.dependencies]]
     arch = "amd64"
-    checksum = "sha256:107f2162c97ef2aaf4c1ae817b89ac0671507f30a948c8c957d11b9432581aae"
+    checksum = "sha256:e01f8b6884d87b513e300bc1d250acc99c5ab71d589c7f43a41b6f26d7aac498"
     cpe = "cpe:2.3:a:python:python:3.13.17:*:*:*:*:*:*:*"
     deprecation_date = "2029-10-31T00:00:00Z"
     id = "python"
@@ -636,12 +828,12 @@ api = "0.7"
     source = "https://www.python.org/ftp/python/3.13.17/Python-3.13.17.tgz"
     source-checksum = "sha256:9cb057caa588f122577a5054a22531cd9c23ab6706f1a19bc95a55380a895177"
     stacks = ["io.buildpacks.stacks.jammy"]
-    uri = "https://artifacts.paketo.io/python/python_3.13.17_linux_amd64_jammy_107f2162.tgz"
+    uri = "https://artifacts.paketo.io/python/python_3.13.17_linux_amd64_jammy_e01f8b68.tgz"
     version = "3.13.17"
 
   [[metadata.dependencies]]
     arch = "arm64"
-    checksum = "sha256:c88caf1b6a72c02ff5a8a106de015aab9a8612f7d233f76edae5bdda18fc921b"
+    checksum = "sha256:47fde57349e75fe3b8adc4f4a833e5769cac915dd3a452295ec40adfd24c4541"
     cpe = "cpe:2.3:a:python:python:3.13.17:*:*:*:*:*:*:*"
     deprecation_date = "2029-10-31T00:00:00Z"
     id = "python"
@@ -652,12 +844,12 @@ api = "0.7"
     source = "https://www.python.org/ftp/python/3.13.17/Python-3.13.17.tgz"
     source-checksum = "sha256:9cb057caa588f122577a5054a22531cd9c23ab6706f1a19bc95a55380a895177"
     stacks = ["io.buildpacks.stacks.jammy"]
-    uri = "https://artifacts.paketo.io/python/python_3.13.17_linux_arm64_jammy_c88caf1b.tgz"
+    uri = "https://artifacts.paketo.io/python/python_3.13.17_linux_arm64_jammy_47fde573.tgz"
     version = "3.13.17"
 
   [[metadata.dependencies]]
     arch = "amd64"
-    checksum = "sha256:0895cd2a322f57ca032e4b8f2b11979ce0906b0d39e128522530b06b9d8b49ae"
+    checksum = "sha256:b3bb5ae06673d5ac2292d1f8bd1bbb04ed3c9a9b18526429c2eb0cb25ca98227"
     cpe = "cpe:2.3:a:python:python:3.13.17:*:*:*:*:*:*:*"
     deprecation_date = "2029-10-31T00:00:00Z"
     id = "python"
@@ -668,12 +860,12 @@ api = "0.7"
     source = "https://www.python.org/ftp/python/3.13.17/Python-3.13.17.tgz"
     source-checksum = "sha256:9cb057caa588f122577a5054a22531cd9c23ab6706f1a19bc95a55380a895177"
     stacks = ["io.buildpacks.stacks.noble"]
-    uri = "https://artifacts.paketo.io/python/python_3.13.17_linux_amd64_noble_0895cd2a.tgz"
+    uri = "https://artifacts.paketo.io/python/python_3.13.17_linux_amd64_noble_b3bb5ae0.tgz"
     version = "3.13.17"
 
   [[metadata.dependencies]]
     arch = "arm64"
-    checksum = "sha256:26983688076d3cf66000e6fd230693572a68f38e947000c882eb2578a95d1959"
+    checksum = "sha256:4be642fbb80360742ae6e6b9fd4d0fabc06a2316104a90f950f8207a734ad2c5"
     cpe = "cpe:2.3:a:python:python:3.13.17:*:*:*:*:*:*:*"
     deprecation_date = "2029-10-31T00:00:00Z"
     id = "python"
@@ -684,7 +876,39 @@ api = "0.7"
     source = "https://www.python.org/ftp/python/3.13.17/Python-3.13.17.tgz"
     source-checksum = "sha256:9cb057caa588f122577a5054a22531cd9c23ab6706f1a19bc95a55380a895177"
     stacks = ["io.buildpacks.stacks.noble"]
-    uri = "https://artifacts.paketo.io/python/python_3.13.17_linux_arm64_noble_26983688.tgz"
+    uri = "https://artifacts.paketo.io/python/python_3.13.17_linux_arm64_noble_4be642fb.tgz"
+    version = "3.13.17"
+
+  [[metadata.dependencies]]
+    arch = "amd64"
+    checksum = "sha256:82e6767f355d3b231497c6311241ad41e7ce547c8029abeff65fbc4256cd97b0"
+    cpe = "cpe:2.3:a:python:python:3.13.17:*:*:*:*:*:*:*"
+    deprecation_date = "2029-10-31T00:00:00Z"
+    id = "python"
+    licenses = ["0BSD", "CNRI-Python-GPL-Compatible", "PSF-2.0"]
+    name = "Python"
+    os = "linux"
+    purl = "pkg:generic/python@3.13.17?checksum=9cb057caa588f122577a5054a22531cd9c23ab6706f1a19bc95a55380a895177&download_url=https://www.python.org/ftp/python/3.13.17/Python-3.13.17.tgz"
+    source = "https://www.python.org/ftp/python/3.13.17/Python-3.13.17.tgz"
+    source-checksum = "sha256:9cb057caa588f122577a5054a22531cd9c23ab6706f1a19bc95a55380a895177"
+    stacks = ["io.buildpacks.stacks.resolute"]
+    uri = "https://artifacts.paketo.io/python/python_3.13.17_linux_amd64_resolute_82e6767f.tgz"
+    version = "3.13.17"
+
+  [[metadata.dependencies]]
+    arch = "arm64"
+    checksum = "sha256:7d9ec29355d301c7e5df4fa8d28aa5c48596ccae5d910b21b497f17e51e24019"
+    cpe = "cpe:2.3:a:python:python:3.13.17:*:*:*:*:*:*:*"
+    deprecation_date = "2029-10-31T00:00:00Z"
+    id = "python"
+    licenses = ["0BSD", "CNRI-Python-GPL-Compatible", "PSF-2.0"]
+    name = "Python"
+    os = "linux"
+    purl = "pkg:generic/python@3.13.17?checksum=9cb057caa588f122577a5054a22531cd9c23ab6706f1a19bc95a55380a895177&download_url=https://www.python.org/ftp/python/3.13.17/Python-3.13.17.tgz"
+    source = "https://www.python.org/ftp/python/3.13.17/Python-3.13.17.tgz"
+    source-checksum = "sha256:9cb057caa588f122577a5054a22531cd9c23ab6706f1a19bc95a55380a895177"
+    stacks = ["io.buildpacks.stacks.resolute"]
+    uri = "https://artifacts.paketo.io/python/python_3.13.17_linux_arm64_resolute_7d9ec293.tgz"
     version = "3.13.17"
 
   [[metadata.dependencies]]
@@ -721,7 +945,7 @@ api = "0.7"
 
   [[metadata.dependencies]]
     arch = "amd64"
-    checksum = "sha256:6a2bea9be7d8d6cf8c5847d4750bdfcabbe4ad6c186d53dcd68bf9e70c3f7ef8"
+    checksum = "sha256:c3097799217255b13873a87ea6887a4da47adb035e4dabd8f19644ee280d3633"
     cpe = "cpe:2.3:a:python:python:3.13.18:*:*:*:*:*:*:*"
     deprecation_date = "2029-10-31T00:00:00Z"
     id = "python"
@@ -732,12 +956,12 @@ api = "0.7"
     source = "https://www.python.org/ftp/python/3.13.18/Python-3.13.18.tgz"
     source-checksum = "sha256:99dbc847fb6a3fb26358370fb4c591215864116ebb584f2b89ab0b74c51dfa2a"
     stacks = ["io.buildpacks.stacks.jammy"]
-    uri = "https://artifacts.paketo.io/python/python_3.13.18_linux_amd64_jammy_6a2bea9b.tgz"
+    uri = "https://artifacts.paketo.io/python/python_3.13.18_linux_amd64_jammy_c3097799.tgz"
     version = "3.13.18"
 
   [[metadata.dependencies]]
     arch = "arm64"
-    checksum = "sha256:67c318f504807531377024b4b197844fb74e9a9262025c01f5a72eb0346b5adb"
+    checksum = "sha256:e7f463f9dcd70d3cd86c5f31db8258ecabfaf9d6f96de2c360bbd62795709c01"
     cpe = "cpe:2.3:a:python:python:3.13.18:*:*:*:*:*:*:*"
     deprecation_date = "2029-10-31T00:00:00Z"
     id = "python"
@@ -748,12 +972,12 @@ api = "0.7"
     source = "https://www.python.org/ftp/python/3.13.18/Python-3.13.18.tgz"
     source-checksum = "sha256:99dbc847fb6a3fb26358370fb4c591215864116ebb584f2b89ab0b74c51dfa2a"
     stacks = ["io.buildpacks.stacks.jammy"]
-    uri = "https://artifacts.paketo.io/python/python_3.13.18_linux_arm64_jammy_67c318f5.tgz"
+    uri = "https://artifacts.paketo.io/python/python_3.13.18_linux_arm64_jammy_e7f463f9.tgz"
     version = "3.13.18"
 
   [[metadata.dependencies]]
     arch = "amd64"
-    checksum = "sha256:1ba36d72f2c146c0cda2230be66c095eae49e0b9d4ea1b9914ec11147dee1f9d"
+    checksum = "sha256:b9ab3da146545b048f3ad060d90e57f56df39a18faf1c88b4a016d43b732dc93"
     cpe = "cpe:2.3:a:python:python:3.13.18:*:*:*:*:*:*:*"
     deprecation_date = "2029-10-31T00:00:00Z"
     id = "python"
@@ -764,12 +988,12 @@ api = "0.7"
     source = "https://www.python.org/ftp/python/3.13.18/Python-3.13.18.tgz"
     source-checksum = "sha256:99dbc847fb6a3fb26358370fb4c591215864116ebb584f2b89ab0b74c51dfa2a"
     stacks = ["io.buildpacks.stacks.noble"]
-    uri = "https://artifacts.paketo.io/python/python_3.13.18_linux_amd64_noble_1ba36d72.tgz"
+    uri = "https://artifacts.paketo.io/python/python_3.13.18_linux_amd64_noble_b9ab3da1.tgz"
     version = "3.13.18"
 
   [[metadata.dependencies]]
     arch = "arm64"
-    checksum = "sha256:82fd6984e2a7a6a80cc08a1ef85ba4a2b77810d56aa82598ec0788cb62224a06"
+    checksum = "sha256:77da5d7181c3938310eedbb5bebf0df30355a6193e2dddc7239c577c51de8e37"
     cpe = "cpe:2.3:a:python:python:3.13.18:*:*:*:*:*:*:*"
     deprecation_date = "2029-10-31T00:00:00Z"
     id = "python"
@@ -780,104 +1004,40 @@ api = "0.7"
     source = "https://www.python.org/ftp/python/3.13.18/Python-3.13.18.tgz"
     source-checksum = "sha256:99dbc847fb6a3fb26358370fb4c591215864116ebb584f2b89ab0b74c51dfa2a"
     stacks = ["io.buildpacks.stacks.noble"]
-    uri = "https://artifacts.paketo.io/python/python_3.13.18_linux_arm64_noble_82fd6984.tgz"
+    uri = "https://artifacts.paketo.io/python/python_3.13.18_linux_arm64_noble_77da5d71.tgz"
     version = "3.13.18"
 
   [[metadata.dependencies]]
     arch = "amd64"
-    checksum = "sha256:8b47e85ee67e93945e93620a051a8f44bfc1e9735ed67075d166f4a74b7a060b"
-    cpe = "cpe:2.3:a:python:python:3.14.9:*:*:*:*:*:*:*"
-    deprecation_date = "2030-10-31T00:00:00Z"
+    checksum = "sha256:b19f233eb6f8d91d5abba7c4663d48c5b7a2bc025a359c85b0b6c8a29aa27760"
+    cpe = "cpe:2.3:a:python:python:3.13.18:*:*:*:*:*:*:*"
+    deprecation_date = "2029-10-31T00:00:00Z"
     id = "python"
     licenses = ["0BSD", "CNRI-Python-GPL-Compatible", "PSF-2.0"]
     name = "Python"
     os = "linux"
-    purl = "pkg:generic/python@3.14.9?checksum=8b47e85ee67e93945e93620a051a8f44bfc1e9735ed67075d166f4a74b7a060b&download_url=https://www.python.org/ftp/python/3.14.9/Python-3.14.9.tgz"
-    source = "https://www.python.org/ftp/python/3.14.9/Python-3.14.9.tgz"
-    source-checksum = "sha256:8b47e85ee67e93945e93620a051a8f44bfc1e9735ed67075d166f4a74b7a060b"
-    stacks = ["*"]
-    uri = "https://www.python.org/ftp/python/3.14.9/Python-3.14.9.tgz"
-    version = "3.14.9"
+    purl = "pkg:generic/python@3.13.18?checksum=99dbc847fb6a3fb26358370fb4c591215864116ebb584f2b89ab0b74c51dfa2a&download_url=https://www.python.org/ftp/python/3.13.18/Python-3.13.18.tgz"
+    source = "https://www.python.org/ftp/python/3.13.18/Python-3.13.18.tgz"
+    source-checksum = "sha256:99dbc847fb6a3fb26358370fb4c591215864116ebb584f2b89ab0b74c51dfa2a"
+    stacks = ["io.buildpacks.stacks.resolute"]
+    uri = "https://artifacts.paketo.io/python/python_3.13.18_linux_amd64_resolute_b19f233e.tgz"
+    version = "3.13.18"
 
   [[metadata.dependencies]]
     arch = "arm64"
-    checksum = "sha256:8b47e85ee67e93945e93620a051a8f44bfc1e9735ed67075d166f4a74b7a060b"
-    cpe = "cpe:2.3:a:python:python:3.14.9:*:*:*:*:*:*:*"
-    deprecation_date = "2030-10-31T00:00:00Z"
+    checksum = "sha256:a5ec853c8f950f94fa008eb9697f63b639c75308d86321873bd694cbc1ce4e0d"
+    cpe = "cpe:2.3:a:python:python:3.13.18:*:*:*:*:*:*:*"
+    deprecation_date = "2029-10-31T00:00:00Z"
     id = "python"
     licenses = ["0BSD", "CNRI-Python-GPL-Compatible", "PSF-2.0"]
     name = "Python"
     os = "linux"
-    purl = "pkg:generic/python@3.14.9?checksum=8b47e85ee67e93945e93620a051a8f44bfc1e9735ed67075d166f4a74b7a060b&download_url=https://www.python.org/ftp/python/3.14.9/Python-3.14.9.tgz"
-    source = "https://www.python.org/ftp/python/3.14.9/Python-3.14.9.tgz"
-    source-checksum = "sha256:8b47e85ee67e93945e93620a051a8f44bfc1e9735ed67075d166f4a74b7a060b"
-    stacks = ["*"]
-    uri = "https://www.python.org/ftp/python/3.14.9/Python-3.14.9.tgz"
-    version = "3.14.9"
-
-  [[metadata.dependencies]]
-    arch = "amd64"
-    checksum = "sha256:1b56e4b7cf548e3a9744ae62834e49350a12f07cf8afe30c6aa426545fcbff97"
-    cpe = "cpe:2.3:a:python:python:3.14.9:*:*:*:*:*:*:*"
-    deprecation_date = "2030-10-31T00:00:00Z"
-    id = "python"
-    licenses = ["0BSD", "CNRI-Python-GPL-Compatible", "PSF-2.0"]
-    name = "Python"
-    os = "linux"
-    purl = "pkg:generic/python@3.14.9?checksum=8b47e85ee67e93945e93620a051a8f44bfc1e9735ed67075d166f4a74b7a060b&download_url=https://www.python.org/ftp/python/3.14.9/Python-3.14.9.tgz"
-    source = "https://www.python.org/ftp/python/3.14.9/Python-3.14.9.tgz"
-    source-checksum = "sha256:8b47e85ee67e93945e93620a051a8f44bfc1e9735ed67075d166f4a74b7a060b"
-    stacks = ["io.buildpacks.stacks.jammy"]
-    uri = "https://artifacts.paketo.io/python/python_3.14.9_linux_amd64_jammy_1b56e4b7.tgz"
-    version = "3.14.9"
-
-  [[metadata.dependencies]]
-    arch = "arm64"
-    checksum = "sha256:2403ad04add3624342c1e80113dcdfdcc368c04f7e6e207f0eaa77fa86435f5e"
-    cpe = "cpe:2.3:a:python:python:3.14.9:*:*:*:*:*:*:*"
-    deprecation_date = "2030-10-31T00:00:00Z"
-    id = "python"
-    licenses = ["0BSD", "CNRI-Python-GPL-Compatible", "PSF-2.0"]
-    name = "Python"
-    os = "linux"
-    purl = "pkg:generic/python@3.14.9?checksum=8b47e85ee67e93945e93620a051a8f44bfc1e9735ed67075d166f4a74b7a060b&download_url=https://www.python.org/ftp/python/3.14.9/Python-3.14.9.tgz"
-    source = "https://www.python.org/ftp/python/3.14.9/Python-3.14.9.tgz"
-    source-checksum = "sha256:8b47e85ee67e93945e93620a051a8f44bfc1e9735ed67075d166f4a74b7a060b"
-    stacks = ["io.buildpacks.stacks.jammy"]
-    uri = "https://artifacts.paketo.io/python/python_3.14.9_linux_arm64_jammy_2403ad04.tgz"
-    version = "3.14.9"
-
-  [[metadata.dependencies]]
-    arch = "amd64"
-    checksum = "sha256:80d74b54e273c9109fddd7f7a4e4a7b5110116b69c387a1f588ff6eb8565e4ea"
-    cpe = "cpe:2.3:a:python:python:3.14.9:*:*:*:*:*:*:*"
-    deprecation_date = "2030-10-31T00:00:00Z"
-    id = "python"
-    licenses = ["0BSD", "CNRI-Python-GPL-Compatible", "PSF-2.0"]
-    name = "Python"
-    os = "linux"
-    purl = "pkg:generic/python@3.14.9?checksum=8b47e85ee67e93945e93620a051a8f44bfc1e9735ed67075d166f4a74b7a060b&download_url=https://www.python.org/ftp/python/3.14.9/Python-3.14.9.tgz"
-    source = "https://www.python.org/ftp/python/3.14.9/Python-3.14.9.tgz"
-    source-checksum = "sha256:8b47e85ee67e93945e93620a051a8f44bfc1e9735ed67075d166f4a74b7a060b"
-    stacks = ["io.buildpacks.stacks.noble"]
-    uri = "https://artifacts.paketo.io/python/python_3.14.9_linux_amd64_noble_80d74b54.tgz"
-    version = "3.14.9"
-
-  [[metadata.dependencies]]
-    arch = "arm64"
-    checksum = "sha256:0c686fcd20d8668ffc7b3e2ae446a250338c105cf3eaa9eeed8d327c69c2f74c"
-    cpe = "cpe:2.3:a:python:python:3.14.9:*:*:*:*:*:*:*"
-    deprecation_date = "2030-10-31T00:00:00Z"
-    id = "python"
-    licenses = ["0BSD", "CNRI-Python-GPL-Compatible", "PSF-2.0"]
-    name = "Python"
-    os = "linux"
-    purl = "pkg:generic/python@3.14.9?checksum=8b47e85ee67e93945e93620a051a8f44bfc1e9735ed67075d166f4a74b7a060b&download_url=https://www.python.org/ftp/python/3.14.9/Python-3.14.9.tgz"
-    source = "https://www.python.org/ftp/python/3.14.9/Python-3.14.9.tgz"
-    source-checksum = "sha256:8b47e85ee67e93945e93620a051a8f44bfc1e9735ed67075d166f4a74b7a060b"
-    stacks = ["io.buildpacks.stacks.noble"]
-    uri = "https://artifacts.paketo.io/python/python_3.14.9_linux_arm64_noble_0c686fcd.tgz"
-    version = "3.14.9"
+    purl = "pkg:generic/python@3.13.18?checksum=99dbc847fb6a3fb26358370fb4c591215864116ebb584f2b89ab0b74c51dfa2a&download_url=https://www.python.org/ftp/python/3.13.18/Python-3.13.18.tgz"
+    source = "https://www.python.org/ftp/python/3.13.18/Python-3.13.18.tgz"
+    source-checksum = "sha256:99dbc847fb6a3fb26358370fb4c591215864116ebb584f2b89ab0b74c51dfa2a"
+    stacks = ["io.buildpacks.stacks.resolute"]
+    uri = "https://artifacts.paketo.io/python/python_3.13.18_linux_arm64_resolute_a5ec853c.tgz"
+    version = "3.13.18"
 
   [[metadata.dependencies]]
     arch = "amd64"
@@ -913,7 +1073,7 @@ api = "0.7"
 
   [[metadata.dependencies]]
     arch = "amd64"
-    checksum = "sha256:00dad1426fa6de0e4408926c6c522fa13e04de70fc715c1ea0b02676711781f6"
+    checksum = "sha256:130e9fea1faf1e468724d60a52d18461d22f99af71f76d6eac728d989467cf53"
     cpe = "cpe:2.3:a:python:python:3.14.10:*:*:*:*:*:*:*"
     deprecation_date = "2030-10-31T00:00:00Z"
     id = "python"
@@ -924,12 +1084,12 @@ api = "0.7"
     source = "https://www.python.org/ftp/python/3.14.10/Python-3.14.10.tgz"
     source-checksum = "sha256:9e4996c19ae5a3df31f10c37723661f71d3455d73bd005f79df7098e5cc13192"
     stacks = ["io.buildpacks.stacks.jammy"]
-    uri = "https://artifacts.paketo.io/python/python_3.14.10_linux_amd64_jammy_00dad142.tgz"
+    uri = "https://artifacts.paketo.io/python/python_3.14.10_linux_amd64_jammy_130e9fea.tgz"
     version = "3.14.10"
 
   [[metadata.dependencies]]
     arch = "arm64"
-    checksum = "sha256:f086c5b33568d4bf70628540722d9149bdef6d9c79c98206f0005b4a8df01a22"
+    checksum = "sha256:95a9e16a05bf76d08d63897c48e1b602fc5ec2db1d116429401b22f4f60c0c95"
     cpe = "cpe:2.3:a:python:python:3.14.10:*:*:*:*:*:*:*"
     deprecation_date = "2030-10-31T00:00:00Z"
     id = "python"
@@ -940,12 +1100,12 @@ api = "0.7"
     source = "https://www.python.org/ftp/python/3.14.10/Python-3.14.10.tgz"
     source-checksum = "sha256:9e4996c19ae5a3df31f10c37723661f71d3455d73bd005f79df7098e5cc13192"
     stacks = ["io.buildpacks.stacks.jammy"]
-    uri = "https://artifacts.paketo.io/python/python_3.14.10_linux_arm64_jammy_f086c5b3.tgz"
+    uri = "https://artifacts.paketo.io/python/python_3.14.10_linux_arm64_jammy_95a9e16a.tgz"
     version = "3.14.10"
 
   [[metadata.dependencies]]
     arch = "amd64"
-    checksum = "sha256:020a93e468b48e658d38dc6d9d140605602607a635028182156a0c3b2cfc2814"
+    checksum = "sha256:53fee9496c8695d89770e6a74400ad525d862748f43b7d02a187e702dbf0b613"
     cpe = "cpe:2.3:a:python:python:3.14.10:*:*:*:*:*:*:*"
     deprecation_date = "2030-10-31T00:00:00Z"
     id = "python"
@@ -956,12 +1116,12 @@ api = "0.7"
     source = "https://www.python.org/ftp/python/3.14.10/Python-3.14.10.tgz"
     source-checksum = "sha256:9e4996c19ae5a3df31f10c37723661f71d3455d73bd005f79df7098e5cc13192"
     stacks = ["io.buildpacks.stacks.noble"]
-    uri = "https://artifacts.paketo.io/python/python_3.14.10_linux_amd64_noble_020a93e4.tgz"
+    uri = "https://artifacts.paketo.io/python/python_3.14.10_linux_amd64_noble_53fee949.tgz"
     version = "3.14.10"
 
   [[metadata.dependencies]]
     arch = "arm64"
-    checksum = "sha256:23987da8b80e6afd878f6acf48d14e61836085262303395443f3ca5ef70a0425"
+    checksum = "sha256:8d639ddd545ac4d32c3b8ce5728e87f63aedca077f1c9b09fb68de397068ee1d"
     cpe = "cpe:2.3:a:python:python:3.14.10:*:*:*:*:*:*:*"
     deprecation_date = "2030-10-31T00:00:00Z"
     id = "python"
@@ -972,8 +1132,424 @@ api = "0.7"
     source = "https://www.python.org/ftp/python/3.14.10/Python-3.14.10.tgz"
     source-checksum = "sha256:9e4996c19ae5a3df31f10c37723661f71d3455d73bd005f79df7098e5cc13192"
     stacks = ["io.buildpacks.stacks.noble"]
-    uri = "https://artifacts.paketo.io/python/python_3.14.10_linux_arm64_noble_23987da8.tgz"
+    uri = "https://artifacts.paketo.io/python/python_3.14.10_linux_arm64_noble_8d639ddd.tgz"
     version = "3.14.10"
+
+  [[metadata.dependencies]]
+    arch = "amd64"
+    checksum = "sha256:41f080c689010e8bb90f58cfcd55f8b3c448a338eb28d88acaad45ca94fb6a6c"
+    cpe = "cpe:2.3:a:python:python:3.14.10:*:*:*:*:*:*:*"
+    deprecation_date = "2030-10-31T00:00:00Z"
+    id = "python"
+    licenses = ["0BSD", "CNRI-Python-GPL-Compatible", "PSF-2.0"]
+    name = "Python"
+    os = "linux"
+    purl = "pkg:generic/python@3.14.10?checksum=9e4996c19ae5a3df31f10c37723661f71d3455d73bd005f79df7098e5cc13192&download_url=https://www.python.org/ftp/python/3.14.10/Python-3.14.10.tgz"
+    source = "https://www.python.org/ftp/python/3.14.10/Python-3.14.10.tgz"
+    source-checksum = "sha256:9e4996c19ae5a3df31f10c37723661f71d3455d73bd005f79df7098e5cc13192"
+    stacks = ["io.buildpacks.stacks.resolute"]
+    uri = "https://artifacts.paketo.io/python/python_3.14.10_linux_amd64_resolute_41f080c6.tgz"
+    version = "3.14.10"
+
+  [[metadata.dependencies]]
+    arch = "arm64"
+    checksum = "sha256:53089ffb3e4dd374679db0bd3418fe319dd743ef35519dc3fd3fd0e881e76d9c"
+    cpe = "cpe:2.3:a:python:python:3.14.10:*:*:*:*:*:*:*"
+    deprecation_date = "2030-10-31T00:00:00Z"
+    id = "python"
+    licenses = ["0BSD", "CNRI-Python-GPL-Compatible", "PSF-2.0"]
+    name = "Python"
+    os = "linux"
+    purl = "pkg:generic/python@3.14.10?checksum=9e4996c19ae5a3df31f10c37723661f71d3455d73bd005f79df7098e5cc13192&download_url=https://www.python.org/ftp/python/3.14.10/Python-3.14.10.tgz"
+    source = "https://www.python.org/ftp/python/3.14.10/Python-3.14.10.tgz"
+    source-checksum = "sha256:9e4996c19ae5a3df31f10c37723661f71d3455d73bd005f79df7098e5cc13192"
+    stacks = ["io.buildpacks.stacks.resolute"]
+    uri = "https://artifacts.paketo.io/python/python_3.14.10_linux_arm64_resolute_53089ffb.tgz"
+    version = "3.14.10"
+
+  [[metadata.dependencies]]
+    arch = "amd64"
+    checksum = "sha256:f5ef0f2eee3292c1f4bc08318f5325fa1fbb050d1f1182ec44f261492281a1c4"
+    cpe = "cpe:2.3:a:python:python:3.14.11:*:*:*:*:*:*:*"
+    deprecation_date = "2030-10-31T00:00:00Z"
+    id = "python"
+    licenses = ["0BSD", "CNRI-Python-GPL-Compatible", "PSF-2.0"]
+    name = "Python"
+    os = "linux"
+    purl = "pkg:generic/python@3.14.11?checksum=f5ef0f2eee3292c1f4bc08318f5325fa1fbb050d1f1182ec44f261492281a1c4&download_url=https://www.python.org/ftp/python/3.14.11/Python-3.14.11.tgz"
+    source = "https://www.python.org/ftp/python/3.14.11/Python-3.14.11.tgz"
+    source-checksum = "sha256:f5ef0f2eee3292c1f4bc08318f5325fa1fbb050d1f1182ec44f261492281a1c4"
+    stacks = ["*"]
+    uri = "https://www.python.org/ftp/python/3.14.11/Python-3.14.11.tgz"
+    version = "3.14.11"
+
+  [[metadata.dependencies]]
+    arch = "arm64"
+    checksum = "sha256:f5ef0f2eee3292c1f4bc08318f5325fa1fbb050d1f1182ec44f261492281a1c4"
+    cpe = "cpe:2.3:a:python:python:3.14.11:*:*:*:*:*:*:*"
+    deprecation_date = "2030-10-31T00:00:00Z"
+    id = "python"
+    licenses = ["0BSD", "CNRI-Python-GPL-Compatible", "PSF-2.0"]
+    name = "Python"
+    os = "linux"
+    purl = "pkg:generic/python@3.14.11?checksum=f5ef0f2eee3292c1f4bc08318f5325fa1fbb050d1f1182ec44f261492281a1c4&download_url=https://www.python.org/ftp/python/3.14.11/Python-3.14.11.tgz"
+    source = "https://www.python.org/ftp/python/3.14.11/Python-3.14.11.tgz"
+    source-checksum = "sha256:f5ef0f2eee3292c1f4bc08318f5325fa1fbb050d1f1182ec44f261492281a1c4"
+    stacks = ["*"]
+    uri = "https://www.python.org/ftp/python/3.14.11/Python-3.14.11.tgz"
+    version = "3.14.11"
+
+  [[metadata.dependencies]]
+    arch = "amd64"
+    checksum = "sha256:9fae213c29435e9088065d8671d6720c538a49ffb7c66f2e31feb09fc065b68a"
+    cpe = "cpe:2.3:a:python:python:3.14.11:*:*:*:*:*:*:*"
+    deprecation_date = "2030-10-31T00:00:00Z"
+    id = "python"
+    licenses = ["0BSD", "CNRI-Python-GPL-Compatible", "PSF-2.0"]
+    name = "Python"
+    os = "linux"
+    purl = "pkg:generic/python@3.14.11?checksum=f5ef0f2eee3292c1f4bc08318f5325fa1fbb050d1f1182ec44f261492281a1c4&download_url=https://www.python.org/ftp/python/3.14.11/Python-3.14.11.tgz"
+    source = "https://www.python.org/ftp/python/3.14.11/Python-3.14.11.tgz"
+    source-checksum = "sha256:f5ef0f2eee3292c1f4bc08318f5325fa1fbb050d1f1182ec44f261492281a1c4"
+    stacks = ["io.buildpacks.stacks.jammy"]
+    uri = "https://artifacts.paketo.io/python/python_3.14.11_linux_amd64_jammy_9fae213c.tgz"
+    version = "3.14.11"
+
+  [[metadata.dependencies]]
+    arch = "arm64"
+    checksum = "sha256:1047194ac801ca66af0075790099d2c02a20bd25b8cb08a81f2b23f54cdfe457"
+    cpe = "cpe:2.3:a:python:python:3.14.11:*:*:*:*:*:*:*"
+    deprecation_date = "2030-10-31T00:00:00Z"
+    id = "python"
+    licenses = ["0BSD", "CNRI-Python-GPL-Compatible", "PSF-2.0"]
+    name = "Python"
+    os = "linux"
+    purl = "pkg:generic/python@3.14.11?checksum=f5ef0f2eee3292c1f4bc08318f5325fa1fbb050d1f1182ec44f261492281a1c4&download_url=https://www.python.org/ftp/python/3.14.11/Python-3.14.11.tgz"
+    source = "https://www.python.org/ftp/python/3.14.11/Python-3.14.11.tgz"
+    source-checksum = "sha256:f5ef0f2eee3292c1f4bc08318f5325fa1fbb050d1f1182ec44f261492281a1c4"
+    stacks = ["io.buildpacks.stacks.jammy"]
+    uri = "https://artifacts.paketo.io/python/python_3.14.11_linux_arm64_jammy_1047194a.tgz"
+    version = "3.14.11"
+
+  [[metadata.dependencies]]
+    arch = "amd64"
+    checksum = "sha256:bd08915b434d92cb2982145e8ed138ad960229d2ad62d3c9a93c27f560f75103"
+    cpe = "cpe:2.3:a:python:python:3.14.11:*:*:*:*:*:*:*"
+    deprecation_date = "2030-10-31T00:00:00Z"
+    id = "python"
+    licenses = ["0BSD", "CNRI-Python-GPL-Compatible", "PSF-2.0"]
+    name = "Python"
+    os = "linux"
+    purl = "pkg:generic/python@3.14.11?checksum=f5ef0f2eee3292c1f4bc08318f5325fa1fbb050d1f1182ec44f261492281a1c4&download_url=https://www.python.org/ftp/python/3.14.11/Python-3.14.11.tgz"
+    source = "https://www.python.org/ftp/python/3.14.11/Python-3.14.11.tgz"
+    source-checksum = "sha256:f5ef0f2eee3292c1f4bc08318f5325fa1fbb050d1f1182ec44f261492281a1c4"
+    stacks = ["io.buildpacks.stacks.noble"]
+    uri = "https://artifacts.paketo.io/python/python_3.14.11_linux_amd64_noble_bd08915b.tgz"
+    version = "3.14.11"
+
+  [[metadata.dependencies]]
+    arch = "arm64"
+    checksum = "sha256:65f57d6c1e57d0feac79f3218fb33d2d3f678abf99842046be69ad0285dda96b"
+    cpe = "cpe:2.3:a:python:python:3.14.11:*:*:*:*:*:*:*"
+    deprecation_date = "2030-10-31T00:00:00Z"
+    id = "python"
+    licenses = ["0BSD", "CNRI-Python-GPL-Compatible", "PSF-2.0"]
+    name = "Python"
+    os = "linux"
+    purl = "pkg:generic/python@3.14.11?checksum=f5ef0f2eee3292c1f4bc08318f5325fa1fbb050d1f1182ec44f261492281a1c4&download_url=https://www.python.org/ftp/python/3.14.11/Python-3.14.11.tgz"
+    source = "https://www.python.org/ftp/python/3.14.11/Python-3.14.11.tgz"
+    source-checksum = "sha256:f5ef0f2eee3292c1f4bc08318f5325fa1fbb050d1f1182ec44f261492281a1c4"
+    stacks = ["io.buildpacks.stacks.noble"]
+    uri = "https://artifacts.paketo.io/python/python_3.14.11_linux_arm64_noble_65f57d6c.tgz"
+    version = "3.14.11"
+
+  [[metadata.dependencies]]
+    arch = "amd64"
+    checksum = "sha256:8144412bb90a10a922c346d81b40d250634996bbf090cc29758c3ab626ba1e5f"
+    cpe = "cpe:2.3:a:python:python:3.14.11:*:*:*:*:*:*:*"
+    deprecation_date = "2030-10-31T00:00:00Z"
+    id = "python"
+    licenses = ["0BSD", "CNRI-Python-GPL-Compatible", "PSF-2.0"]
+    name = "Python"
+    os = "linux"
+    purl = "pkg:generic/python@3.14.11?checksum=f5ef0f2eee3292c1f4bc08318f5325fa1fbb050d1f1182ec44f261492281a1c4&download_url=https://www.python.org/ftp/python/3.14.11/Python-3.14.11.tgz"
+    source = "https://www.python.org/ftp/python/3.14.11/Python-3.14.11.tgz"
+    source-checksum = "sha256:f5ef0f2eee3292c1f4bc08318f5325fa1fbb050d1f1182ec44f261492281a1c4"
+    stacks = ["io.buildpacks.stacks.resolute"]
+    uri = "https://artifacts.paketo.io/python/python_3.14.11_linux_amd64_resolute_8144412b.tgz"
+    version = "3.14.11"
+
+  [[metadata.dependencies]]
+    arch = "arm64"
+    checksum = "sha256:fa09a264a032ed5508fd343e35a50a8d9e1c60395a18202a589e80e5a63c29d8"
+    cpe = "cpe:2.3:a:python:python:3.14.11:*:*:*:*:*:*:*"
+    deprecation_date = "2030-10-31T00:00:00Z"
+    id = "python"
+    licenses = ["0BSD", "CNRI-Python-GPL-Compatible", "PSF-2.0"]
+    name = "Python"
+    os = "linux"
+    purl = "pkg:generic/python@3.14.11?checksum=f5ef0f2eee3292c1f4bc08318f5325fa1fbb050d1f1182ec44f261492281a1c4&download_url=https://www.python.org/ftp/python/3.14.11/Python-3.14.11.tgz"
+    source = "https://www.python.org/ftp/python/3.14.11/Python-3.14.11.tgz"
+    source-checksum = "sha256:f5ef0f2eee3292c1f4bc08318f5325fa1fbb050d1f1182ec44f261492281a1c4"
+    stacks = ["io.buildpacks.stacks.resolute"]
+    uri = "https://artifacts.paketo.io/python/python_3.14.11_linux_arm64_resolute_fa09a264.tgz"
+    version = "3.14.11"
+
+  [[metadata.dependencies]]
+    arch = "amd64"
+    checksum = "sha256:f74e1db0eabd651cd01e4e2a00201bd41866abe74869ab716f9bf33cbbaa0943"
+    cpe = "cpe:2.3:a:python:python:3.15.2:*:*:*:*:*:*:*"
+    deprecation_date = "2031-10-31T00:00:00Z"
+    id = "python"
+    licenses = ["0BSD", "CNRI-Python-GPL-Compatible", "PSF-2.0"]
+    name = "Python"
+    os = "linux"
+    purl = "pkg:generic/python@3.15.2?checksum=f74e1db0eabd651cd01e4e2a00201bd41866abe74869ab716f9bf33cbbaa0943&download_url=https://www.python.org/ftp/python/3.15.2/Python-3.15.2.tgz"
+    source = "https://www.python.org/ftp/python/3.15.2/Python-3.15.2.tgz"
+    source-checksum = "sha256:f74e1db0eabd651cd01e4e2a00201bd41866abe74869ab716f9bf33cbbaa0943"
+    stacks = ["*"]
+    uri = "https://www.python.org/ftp/python/3.15.2/Python-3.15.2.tgz"
+    version = "3.15.2"
+
+  [[metadata.dependencies]]
+    arch = "arm64"
+    checksum = "sha256:f74e1db0eabd651cd01e4e2a00201bd41866abe74869ab716f9bf33cbbaa0943"
+    cpe = "cpe:2.3:a:python:python:3.15.2:*:*:*:*:*:*:*"
+    deprecation_date = "2031-10-31T00:00:00Z"
+    id = "python"
+    licenses = ["0BSD", "CNRI-Python-GPL-Compatible", "PSF-2.0"]
+    name = "Python"
+    os = "linux"
+    purl = "pkg:generic/python@3.15.2?checksum=f74e1db0eabd651cd01e4e2a00201bd41866abe74869ab716f9bf33cbbaa0943&download_url=https://www.python.org/ftp/python/3.15.2/Python-3.15.2.tgz"
+    source = "https://www.python.org/ftp/python/3.15.2/Python-3.15.2.tgz"
+    source-checksum = "sha256:f74e1db0eabd651cd01e4e2a00201bd41866abe74869ab716f9bf33cbbaa0943"
+    stacks = ["*"]
+    uri = "https://www.python.org/ftp/python/3.15.2/Python-3.15.2.tgz"
+    version = "3.15.2"
+
+  [[metadata.dependencies]]
+    arch = "amd64"
+    checksum = "sha256:0b4af4fe0be0817d2186eab0dd35efaa571f85f8e59c3e98ecddb3410aa3a14b"
+    cpe = "cpe:2.3:a:python:python:3.15.2:*:*:*:*:*:*:*"
+    deprecation_date = "2031-10-31T00:00:00Z"
+    id = "python"
+    licenses = ["0BSD", "CNRI-Python-GPL-Compatible", "PSF-2.0"]
+    name = "Python"
+    os = "linux"
+    purl = "pkg:generic/python@3.15.2?checksum=f74e1db0eabd651cd01e4e2a00201bd41866abe74869ab716f9bf33cbbaa0943&download_url=https://www.python.org/ftp/python/3.15.2/Python-3.15.2.tgz"
+    source = "https://www.python.org/ftp/python/3.15.2/Python-3.15.2.tgz"
+    source-checksum = "sha256:f74e1db0eabd651cd01e4e2a00201bd41866abe74869ab716f9bf33cbbaa0943"
+    stacks = ["io.buildpacks.stacks.jammy"]
+    uri = "https://artifacts.paketo.io/python/python_3.15.2_linux_amd64_jammy_0b4af4fe.tgz"
+    version = "3.15.2"
+
+  [[metadata.dependencies]]
+    arch = "arm64"
+    checksum = "sha256:e196dfe945bb298c9000013bb3d8a739a384c4035313837eab7f8664b13656c0"
+    cpe = "cpe:2.3:a:python:python:3.15.2:*:*:*:*:*:*:*"
+    deprecation_date = "2031-10-31T00:00:00Z"
+    id = "python"
+    licenses = ["0BSD", "CNRI-Python-GPL-Compatible", "PSF-2.0"]
+    name = "Python"
+    os = "linux"
+    purl = "pkg:generic/python@3.15.2?checksum=f74e1db0eabd651cd01e4e2a00201bd41866abe74869ab716f9bf33cbbaa0943&download_url=https://www.python.org/ftp/python/3.15.2/Python-3.15.2.tgz"
+    source = "https://www.python.org/ftp/python/3.15.2/Python-3.15.2.tgz"
+    source-checksum = "sha256:f74e1db0eabd651cd01e4e2a00201bd41866abe74869ab716f9bf33cbbaa0943"
+    stacks = ["io.buildpacks.stacks.jammy"]
+    uri = "https://artifacts.paketo.io/python/python_3.15.2_linux_arm64_jammy_e196dfe9.tgz"
+    version = "3.15.2"
+
+  [[metadata.dependencies]]
+    arch = "amd64"
+    checksum = "sha256:0bfc0fe0062cc007d05e7c960511f37fb5db551554498b4a51072b4fa75e413e"
+    cpe = "cpe:2.3:a:python:python:3.15.2:*:*:*:*:*:*:*"
+    deprecation_date = "2031-10-31T00:00:00Z"
+    id = "python"
+    licenses = ["0BSD", "CNRI-Python-GPL-Compatible", "PSF-2.0"]
+    name = "Python"
+    os = "linux"
+    purl = "pkg:generic/python@3.15.2?checksum=f74e1db0eabd651cd01e4e2a00201bd41866abe74869ab716f9bf33cbbaa0943&download_url=https://www.python.org/ftp/python/3.15.2/Python-3.15.2.tgz"
+    source = "https://www.python.org/ftp/python/3.15.2/Python-3.15.2.tgz"
+    source-checksum = "sha256:f74e1db0eabd651cd01e4e2a00201bd41866abe74869ab716f9bf33cbbaa0943"
+    stacks = ["io.buildpacks.stacks.noble"]
+    uri = "https://artifacts.paketo.io/python/python_3.15.2_linux_amd64_noble_0bfc0fe0.tgz"
+    version = "3.15.2"
+
+  [[metadata.dependencies]]
+    arch = "arm64"
+    checksum = "sha256:a1d884afe1c4b4d84b6e2c87bb43a80c41e87dec9cc1ea6e286ef3741f64eda1"
+    cpe = "cpe:2.3:a:python:python:3.15.2:*:*:*:*:*:*:*"
+    deprecation_date = "2031-10-31T00:00:00Z"
+    id = "python"
+    licenses = ["0BSD", "CNRI-Python-GPL-Compatible", "PSF-2.0"]
+    name = "Python"
+    os = "linux"
+    purl = "pkg:generic/python@3.15.2?checksum=f74e1db0eabd651cd01e4e2a00201bd41866abe74869ab716f9bf33cbbaa0943&download_url=https://www.python.org/ftp/python/3.15.2/Python-3.15.2.tgz"
+    source = "https://www.python.org/ftp/python/3.15.2/Python-3.15.2.tgz"
+    source-checksum = "sha256:f74e1db0eabd651cd01e4e2a00201bd41866abe74869ab716f9bf33cbbaa0943"
+    stacks = ["io.buildpacks.stacks.noble"]
+    uri = "https://artifacts.paketo.io/python/python_3.15.2_linux_arm64_noble_a1d884af.tgz"
+    version = "3.15.2"
+
+  [[metadata.dependencies]]
+    arch = "amd64"
+    checksum = "sha256:2eb6a0e6579879613bb113247c364f8ef3ba72b7e2a719970c0d07be6f4509be"
+    cpe = "cpe:2.3:a:python:python:3.15.2:*:*:*:*:*:*:*"
+    deprecation_date = "2031-10-31T00:00:00Z"
+    id = "python"
+    licenses = ["0BSD", "CNRI-Python-GPL-Compatible", "PSF-2.0"]
+    name = "Python"
+    os = "linux"
+    purl = "pkg:generic/python@3.15.2?checksum=f74e1db0eabd651cd01e4e2a00201bd41866abe74869ab716f9bf33cbbaa0943&download_url=https://www.python.org/ftp/python/3.15.2/Python-3.15.2.tgz"
+    source = "https://www.python.org/ftp/python/3.15.2/Python-3.15.2.tgz"
+    source-checksum = "sha256:f74e1db0eabd651cd01e4e2a00201bd41866abe74869ab716f9bf33cbbaa0943"
+    stacks = ["io.buildpacks.stacks.resolute"]
+    uri = "https://artifacts.paketo.io/python/python_3.15.2_linux_amd64_resolute_2eb6a0e6.tgz"
+    version = "3.15.2"
+
+  [[metadata.dependencies]]
+    arch = "arm64"
+    checksum = "sha256:e57828f7e0bb18bd0c7205e7a7a4a5a0f830966d9b402b298f3119ff433983d5"
+    cpe = "cpe:2.3:a:python:python:3.15.2:*:*:*:*:*:*:*"
+    deprecation_date = "2031-10-31T00:00:00Z"
+    id = "python"
+    licenses = ["0BSD", "CNRI-Python-GPL-Compatible", "PSF-2.0"]
+    name = "Python"
+    os = "linux"
+    purl = "pkg:generic/python@3.15.2?checksum=f74e1db0eabd651cd01e4e2a00201bd41866abe74869ab716f9bf33cbbaa0943&download_url=https://www.python.org/ftp/python/3.15.2/Python-3.15.2.tgz"
+    source = "https://www.python.org/ftp/python/3.15.2/Python-3.15.2.tgz"
+    source-checksum = "sha256:f74e1db0eabd651cd01e4e2a00201bd41866abe74869ab716f9bf33cbbaa0943"
+    stacks = ["io.buildpacks.stacks.resolute"]
+    uri = "https://artifacts.paketo.io/python/python_3.15.2_linux_arm64_resolute_e57828f7.tgz"
+    version = "3.15.2"
+
+  [[metadata.dependencies]]
+    arch = "amd64"
+    checksum = "sha256:c2ff884704a084b8c9ef7b63f4ab2f1c533901fad36be52cfac6835be8e6baf6"
+    cpe = "cpe:2.3:a:python:python:3.15.3:*:*:*:*:*:*:*"
+    deprecation_date = "2031-10-31T00:00:00Z"
+    id = "python"
+    licenses = ["0BSD", "CNRI-Python-GPL-Compatible", "PSF-2.0"]
+    name = "Python"
+    os = "linux"
+    purl = "pkg:generic/python@3.15.3?checksum=c2ff884704a084b8c9ef7b63f4ab2f1c533901fad36be52cfac6835be8e6baf6&download_url=https://www.python.org/ftp/python/3.15.3/Python-3.15.3.tgz"
+    source = "https://www.python.org/ftp/python/3.15.3/Python-3.15.3.tgz"
+    source-checksum = "sha256:c2ff884704a084b8c9ef7b63f4ab2f1c533901fad36be52cfac6835be8e6baf6"
+    stacks = ["*"]
+    uri = "https://www.python.org/ftp/python/3.15.3/Python-3.15.3.tgz"
+    version = "3.15.3"
+
+  [[metadata.dependencies]]
+    arch = "arm64"
+    checksum = "sha256:c2ff884704a084b8c9ef7b63f4ab2f1c533901fad36be52cfac6835be8e6baf6"
+    cpe = "cpe:2.3:a:python:python:3.15.3:*:*:*:*:*:*:*"
+    deprecation_date = "2031-10-31T00:00:00Z"
+    id = "python"
+    licenses = ["0BSD", "CNRI-Python-GPL-Compatible", "PSF-2.0"]
+    name = "Python"
+    os = "linux"
+    purl = "pkg:generic/python@3.15.3?checksum=c2ff884704a084b8c9ef7b63f4ab2f1c533901fad36be52cfac6835be8e6baf6&download_url=https://www.python.org/ftp/python/3.15.3/Python-3.15.3.tgz"
+    source = "https://www.python.org/ftp/python/3.15.3/Python-3.15.3.tgz"
+    source-checksum = "sha256:c2ff884704a084b8c9ef7b63f4ab2f1c533901fad36be52cfac6835be8e6baf6"
+    stacks = ["*"]
+    uri = "https://www.python.org/ftp/python/3.15.3/Python-3.15.3.tgz"
+    version = "3.15.3"
+
+  [[metadata.dependencies]]
+    arch = "amd64"
+    checksum = "sha256:4292501f81eb1e51428137d2c7fc89c329b3492c8ed459bc490e268296af8d81"
+    cpe = "cpe:2.3:a:python:python:3.15.3:*:*:*:*:*:*:*"
+    deprecation_date = "2031-10-31T00:00:00Z"
+    id = "python"
+    licenses = ["0BSD", "CNRI-Python-GPL-Compatible", "PSF-2.0"]
+    name = "Python"
+    os = "linux"
+    purl = "pkg:generic/python@3.15.3?checksum=c2ff884704a084b8c9ef7b63f4ab2f1c533901fad36be52cfac6835be8e6baf6&download_url=https://www.python.org/ftp/python/3.15.3/Python-3.15.3.tgz"
+    source = "https://www.python.org/ftp/python/3.15.3/Python-3.15.3.tgz"
+    source-checksum = "sha256:c2ff884704a084b8c9ef7b63f4ab2f1c533901fad36be52cfac6835be8e6baf6"
+    stacks = ["io.buildpacks.stacks.jammy"]
+    uri = "https://artifacts.paketo.io/python/python_3.15.3_linux_amd64_jammy_4292501f.tgz"
+    version = "3.15.3"
+
+  [[metadata.dependencies]]
+    arch = "arm64"
+    checksum = "sha256:680104e482b3f6781d23d5f38756e718779f053ff670bf5af57d63ed78812ff0"
+    cpe = "cpe:2.3:a:python:python:3.15.3:*:*:*:*:*:*:*"
+    deprecation_date = "2031-10-31T00:00:00Z"
+    id = "python"
+    licenses = ["0BSD", "CNRI-Python-GPL-Compatible", "PSF-2.0"]
+    name = "Python"
+    os = "linux"
+    purl = "pkg:generic/python@3.15.3?checksum=c2ff884704a084b8c9ef7b63f4ab2f1c533901fad36be52cfac6835be8e6baf6&download_url=https://www.python.org/ftp/python/3.15.3/Python-3.15.3.tgz"
+    source = "https://www.python.org/ftp/python/3.15.3/Python-3.15.3.tgz"
+    source-checksum = "sha256:c2ff884704a084b8c9ef7b63f4ab2f1c533901fad36be52cfac6835be8e6baf6"
+    stacks = ["io.buildpacks.stacks.jammy"]
+    uri = "https://artifacts.paketo.io/python/python_3.15.3_linux_arm64_jammy_680104e4.tgz"
+    version = "3.15.3"
+
+  [[metadata.dependencies]]
+    arch = "amd64"
+    checksum = "sha256:360b83eafbaa98735ba90d96872276591fd4a056dc2055a50fe36678582b4a0c"
+    cpe = "cpe:2.3:a:python:python:3.15.3:*:*:*:*:*:*:*"
+    deprecation_date = "2031-10-31T00:00:00Z"
+    id = "python"
+    licenses = ["0BSD", "CNRI-Python-GPL-Compatible", "PSF-2.0"]
+    name = "Python"
+    os = "linux"
+    purl = "pkg:generic/python@3.15.3?checksum=c2ff884704a084b8c9ef7b63f4ab2f1c533901fad36be52cfac6835be8e6baf6&download_url=https://www.python.org/ftp/python/3.15.3/Python-3.15.3.tgz"
+    source = "https://www.python.org/ftp/python/3.15.3/Python-3.15.3.tgz"
+    source-checksum = "sha256:c2ff884704a084b8c9ef7b63f4ab2f1c533901fad36be52cfac6835be8e6baf6"
+    stacks = ["io.buildpacks.stacks.noble"]
+    uri = "https://artifacts.paketo.io/python/python_3.15.3_linux_amd64_noble_360b83ea.tgz"
+    version = "3.15.3"
+
+  [[metadata.dependencies]]
+    arch = "arm64"
+    checksum = "sha256:b2b7ad76731e86718a748019b926d2a7ba8b7aa458b1039f9dd0738f5fd63fef"
+    cpe = "cpe:2.3:a:python:python:3.15.3:*:*:*:*:*:*:*"
+    deprecation_date = "2031-10-31T00:00:00Z"
+    id = "python"
+    licenses = ["0BSD", "CNRI-Python-GPL-Compatible", "PSF-2.0"]
+    name = "Python"
+    os = "linux"
+    purl = "pkg:generic/python@3.15.3?checksum=c2ff884704a084b8c9ef7b63f4ab2f1c533901fad36be52cfac6835be8e6baf6&download_url=https://www.python.org/ftp/python/3.15.3/Python-3.15.3.tgz"
+    source = "https://www.python.org/ftp/python/3.15.3/Python-3.15.3.tgz"
+    source-checksum = "sha256:c2ff884704a084b8c9ef7b63f4ab2f1c533901fad36be52cfac6835be8e6baf6"
+    stacks = ["io.buildpacks.stacks.noble"]
+    uri = "https://artifacts.paketo.io/python/python_3.15.3_linux_arm64_noble_b2b7ad76.tgz"
+    version = "3.15.3"
+
+  [[metadata.dependencies]]
+    arch = "amd64"
+    checksum = "sha256:62a8805e0d704c171bcb02a15f136d1bc3dd34eb53ad29466140e6e711617a16"
+    cpe = "cpe:2.3:a:python:python:3.15.3:*:*:*:*:*:*:*"
+    deprecation_date = "2031-10-31T00:00:00Z"
+    id = "python"
+    licenses = ["0BSD", "CNRI-Python-GPL-Compatible", "PSF-2.0"]
+    name = "Python"
+    os = "linux"
+    purl = "pkg:generic/python@3.15.3?checksum=c2ff884704a084b8c9ef7b63f4ab2f1c533901fad36be52cfac6835be8e6baf6&download_url=https://www.python.org/ftp/python/3.15.3/Python-3.15.3.tgz"
+    source = "https://www.python.org/ftp/python/3.15.3/Python-3.15.3.tgz"
+    source-checksum = "sha256:c2ff884704a084b8c9ef7b63f4ab2f1c533901fad36be52cfac6835be8e6baf6"
+    stacks = ["io.buildpacks.stacks.resolute"]
+    uri = "https://artifacts.paketo.io/python/python_3.15.3_linux_amd64_resolute_62a8805e.tgz"
+    version = "3.15.3"
+
+  [[metadata.dependencies]]
+    arch = "arm64"
+    checksum = "sha256:86d010f075f71c59eaf9d7c98267c096f7eabf8896cdec65cce05326e48bef1f"
+    cpe = "cpe:2.3:a:python:python:3.15.3:*:*:*:*:*:*:*"
+    deprecation_date = "2031-10-31T00:00:00Z"
+    id = "python"
+    licenses = ["0BSD", "CNRI-Python-GPL-Compatible", "PSF-2.0"]
+    name = "Python"
+    os = "linux"
+    purl = "pkg:generic/python@3.15.3?checksum=c2ff884704a084b8c9ef7b63f4ab2f1c533901fad36be52cfac6835be8e6baf6&download_url=https://www.python.org/ftp/python/3.15.3/Python-3.15.3.tgz"
+    source = "https://www.python.org/ftp/python/3.15.3/Python-3.15.3.tgz"
+    source-checksum = "sha256:c2ff884704a084b8c9ef7b63f4ab2f1c533901fad36be52cfac6835be8e6baf6"
+    stacks = ["io.buildpacks.stacks.resolute"]
+    uri = "https://artifacts.paketo.io/python/python_3.15.3_linux_arm64_resolute_86d010f0.tgz"
+    version = "3.15.3"
 
   [[metadata.dependency-constraints]]
     constraint = "3.10.*"
@@ -997,6 +1573,11 @@ api = "0.7"
 
   [[metadata.dependency-constraints]]
     constraint = "3.14.*"
+    id = "python"
+    patches = 2
+
+  [[metadata.dependency-constraints]]
+    constraint = "3.15.*"
     id = "python"
     patches = 2
 
