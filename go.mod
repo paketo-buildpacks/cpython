@@ -61,8 +61,8 @@ require (
 	github.com/aquasecurity/go-version v0.0.1 // indirect
 	github.com/aws/aws-sdk-go-v2 v1.49.0 // indirect
 	github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream v1.7.29 // indirect
-	github.com/aws/aws-sdk-go-v2/config v1.33.24 // indirect
-	github.com/aws/aws-sdk-go-v2/credentials v1.21.6 // indirect
+	github.com/aws/aws-sdk-go-v2/config v1.33.25 // indirect
+	github.com/aws/aws-sdk-go-v2/credentials v1.21.7 // indirect
 	github.com/aws/aws-sdk-go-v2/feature/ec2/imds v1.20.12 // indirect
 	github.com/aws/aws-sdk-go-v2/internal/configsources v1.5.15 // indirect
 	github.com/aws/aws-sdk-go-v2/internal/endpoints/v2 v2.8.15 // indirect
@@ -75,8 +75,8 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/signin v1.14.3 // indirect
 	github.com/aws/aws-sdk-go-v2/service/sso v1.39.8 // indirect
 	github.com/aws/aws-sdk-go-v2/service/ssooidc v1.44.8 // indirect
-	github.com/aws/aws-sdk-go-v2/service/sts v1.53.3 // indirect
-	github.com/aws/smithy-go v1.28.12 // indirect
+	github.com/aws/aws-sdk-go-v2/service/sts v1.54.0 // indirect
+	github.com/aws/smithy-go v1.28.13 // indirect
 	github.com/aymanbagabas/go-osc52/v2 v2.0.1 // indirect
 	github.com/bgentry/go-netrc v0.0.0-20140422174119-9fd32a8b3d3d // indirect
 	github.com/bitnami/go-version v0.0.0-20251209151629-b46c9d8f1f27 // indirect
@@ -139,7 +139,7 @@ require (
 	github.com/github/go-spdx/v2 v2.8.0 // indirect
 	github.com/go-git/gcfg v1.5.1-0.20230307220236-3a3c6141e376 // indirect
 	github.com/go-git/go-billy/v5 v5.9.2 // indirect
-	github.com/go-git/go-git/v5 v5.19.3 // indirect
+	github.com/go-git/go-git/v5 v5.19.4 // indirect
 	github.com/go-jose/go-jose/v4 v4.1.9 // indirect
 	github.com/go-logr/logr v1.4.4 // indirect
 	github.com/go-logr/stdr v1.2.2 // indirect
@@ -170,7 +170,7 @@ require (
 	github.com/hashicorp/golang-lru/v2 v2.0.7 // indirect
 	github.com/hashicorp/hcl/v2 v2.25.0 // indirect
 	github.com/henvic/httpretty v0.2.0 // indirect
-	github.com/huandu/xstrings v1.6.6 // indirect
+	github.com/huandu/xstrings v1.6.7 // indirect
 	github.com/iancoleman/strcase v0.3.0 // indirect
 	github.com/inconshreveable/mousetrap v1.1.0 // indirect
 	github.com/jbenet/go-context v0.0.0-20150711004518-d14ea06fba99 // indirect
@@ -231,7 +231,7 @@ require (
 	github.com/pborman/indent v1.2.1 // indirect
 	github.com/pelletier/go-toml v1.9.5 // indirect
 	github.com/pelletier/go-toml/v2 v2.4.3 // indirect
-	github.com/pierrec/lz4/v4 v4.1.34 // indirect
+	github.com/pierrec/lz4/v4 v4.1.35 // indirect
 	github.com/piprate/json-gold v0.9.1 // indirect
 	github.com/pjbgf/sha1cd v0.8.0 // indirect
 	github.com/pkg/errors v0.9.1 // indirect
