@@ -4,7 +4,7 @@ go 1.27.5
 
 require (
 	github.com/BurntSushi/toml v1.6.0
-	github.com/onsi/gomega v1.47.3
+	github.com/onsi/gomega v1.47.4
 	github.com/paketo-buildpacks/occam v0.31.4
 	github.com/paketo-buildpacks/packit/v2 v2.26.0
 	github.com/sclevine/spec v1.4.0
@@ -77,7 +77,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/sso v1.41.3 // indirect
 	github.com/aws/aws-sdk-go-v2/service/ssooidc v1.46.3 // indirect
 	github.com/aws/aws-sdk-go-v2/service/sts v1.57.3 // indirect
-	github.com/aws/smithy-go v1.32.0 // indirect
+	github.com/aws/smithy-go v1.32.1 // indirect
 	github.com/aymanbagabas/go-osc52/v2 v2.0.1 // indirect
 	github.com/bgentry/go-netrc v0.0.0-20140422174119-9fd32a8b3d3d // indirect
 	github.com/bitnami/go-version v0.0.0-20251209151629-b46c9d8f1f27 // indirect
